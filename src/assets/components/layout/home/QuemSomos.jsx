@@ -3,7 +3,7 @@ import "./QuemSomos.css";
 function QuemSomos() {
   return (
     <div className="quem-somos" id="quemsomos">
-      <img src="/images/HOME QUEM SOMOS.png" alt="" loading="lazy" />
+      <img src="/images/HOME QUEM SOMOS.png" alt="3P Energia: Propósito, Performance e Preservação" width="3664" height="1990" loading="lazy" />
       <div className="text">
         <h2>Quem Somos</h2>
         <p>

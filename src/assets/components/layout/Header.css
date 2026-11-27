@@ -38,8 +38,22 @@
   color: #047060;
 }
 
-.header-link:hover {
-  color: #5de280;
+/* Só em dispositivos com mouse: evita o "hover preso" depois de um toque no celular */
+@media (hover: hover) {
+  .header-link:hover {
+    color: #5de280;
+  }
+}
+
+.header-item-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header-submenu-toggle,
+.header-submenu-all {
+  display: none;
 }
 
 .navbar-nav .header-link.active {
@@ -52,16 +66,154 @@
 }
 
 .header-logo img {
-  content: url("/images/3p logo branco e laranja.png");
+  height: auto;
+  width: auto;
   max-height: 100px;
 }
 
-.header-bg.scrolled .header-logo img {
-  content: url("/images/REDESIGN 3P ENERGIA COLORIDO.png");
-  max-height: 100px;
+/* Logo claro no topo; colorido depois de rolar */
+.header-logo .header-logo-color,
+.header-bg.scrolled .header-logo .header-logo-light {
+  display: none;
 }
 
+.header-bg.scrolled .header-logo .header-logo-color {
+  display: inline-block;
+}
 
+.header-item {
+  position: relative;
+  list-style: none;
+}
+
+.header-submenu {
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 0;
+}
+
+.header-submenu-link {
+  display: block;
+  padding: 0.35rem 1rem;
+  color: #047060;
+  font-weight: 500;
+  font-size: 0.95rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+@media (hover: hover) {
+  .header-submenu-link:hover {
+    color: #bd791a;
+    background-color: #f0f0f0;
+  }
+}
+
+.header-submenu-link:focus-visible {
+  color: #bd791a;
+  background-color: #f0f0f0;
+}
+
+/* Desktop: submenu suspenso ao passar o mouse ou focar com teclado */
+@media (min-width: 992px) {
+  .header-submenu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 260px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s, visibility 0.2s;
+    z-index: 10;
+  }
+
+  .has-submenu:hover .header-submenu,
+  .has-submenu:focus-within .header-submenu {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+/* Mobile: submenu aparece recuado dentro do menu aberto */
+@media (max-width: 991px) {
+  /* Recolhido por padrão; os links continuam no HTML */
+  .header-submenu {
+    display: none;
+    padding: 0 0 0.5rem;
+    text-align: center;
+  }
+
+  .header-submenu.open {
+    display: block;
+  }
+
+  /* No mobile, "Soluções" é um botão que só abre/fecha o submenu;
+     o link para /solucoes/ vira o item "Todas as soluções" */
+  .has-submenu .header-link-desktop {
+    display: none;
+  }
+
+  .header-submenu-toggle {
+    position: relative;
+    display: inline-block;
+    padding: 0.5rem 0;
+    border: none;
+    background: transparent;
+    font-size: clamp(0.8rem, 2.5vw, 1.1rem);
+    font-weight: 500;
+  }
+
+  .header-submenu-toggle.active,
+  .header-submenu-toggle.active * {
+    color: #5de280 !important;
+  }
+
+  .header-bg.scrolled .header-submenu-toggle,
+  .header-bg.scrolled .header-submenu-toggle * {
+    color: #047060 !important;
+  }
+
+  /* Seta fora do fluxo: o texto fica centralizado como os outros itens */
+  .header-submenu-chevron {
+    position: absolute;
+    left: 100%;
+    top: 50%;
+    margin-left: 0.4rem;
+    font-size: 0.55rem;
+    opacity: 0.6;
+    transform: translateY(-50%);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+
+  .header-submenu-toggle.open .header-submenu-chevron {
+    opacity: 0.9;
+    transform: translateY(-50%) rotate(180deg);
+  }
+
+  .header-submenu-all {
+    display: block;
+  }
+
+  .header-submenu-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.75rem;
+    padding: 0.25rem 1rem;
+    white-space: normal;
+  }
+
+  .header-bg.scrolled .header-submenu-link {
+    color: #047060;
+  }
+
+  .header-submenu-link:focus-visible {
+    background-color: transparent;
+    color: #5de280;
+  }
+}
 
 @media (max-width: 991px) {
   .header-container {

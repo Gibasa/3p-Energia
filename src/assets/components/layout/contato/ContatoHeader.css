@@ -12,7 +12,7 @@
   z-index: 1;
 }
 
-.contato-header h2 {
+.contato-header h1 {
   font-size: 3.5rem;
   text-decoration: underline;
   text-decoration-color: #bd791a;
@@ -20,7 +20,7 @@
 }
 
 @media (max-width: 599px) {
-  .contato-header h2 {
+  .contato-header h1 {
     font-size: 2rem;
   }
 }

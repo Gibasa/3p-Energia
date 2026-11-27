@@ -1,55 +1,47 @@
 import "./PortfolioCards.css";
-import "./PortfolioDiversos";
 import { useState } from "react";
-import { CSSTransition, TransitionGroup } from "react-transition-group";
 import PortfolioDiversos from "./PortfolioDiversos";
 import PortfolioEpc from "./PortfolioEpc";
 
-function PortfolioCards() {
-  const [selectedLink, setSelectedLink] = useState("epc");
+const ABAS = [
+  { id: "epc", label: "EPC", Component: PortfolioEpc },
+  { id: "diversos", label: "VAREJO", Component: PortfolioDiversos },
+];
 
-  const handleLinkClick = (link) => {
-    setSelectedLink(link);
-  };
+// As duas abas ficam no HTML; a inativa só é escondida (atributo hidden).
+function PortfolioCards() {
+  const [selected, setSelected] = useState("epc");
+
   return (
     <div className="portfolio-cards">
-      <div className="portfolio-menu">
-        <div
-          className={`portfolio-menu-link ${selectedLink === "epc" ? "selected" : ""}`}
-          onClick={() => handleLinkClick("epc")}
-        >
-          <div className="title">EPC</div>
-          <span></span>
-        </div>
-        <div
-          className={`portfolio-menu-link ${
-            selectedLink === "diversos" ? "selected" : ""
-          }`}
-          onClick={() => handleLinkClick("diversos")}
-        >
-          <span></span>
-          <div className="title">VAREJO</div>
-        </div>
+      <div className="portfolio-menu" role="tablist">
+        {ABAS.map((aba) => (
+          <button
+            key={aba.id}
+            type="button"
+            role="tab"
+            id={`aba-${aba.id}`}
+            aria-selected={selected === aba.id}
+            aria-controls={`painel-${aba.id}`}
+            className={`portfolio-menu-link ${selected === aba.id ? "selected" : ""}`}
+            onClick={() => setSelected(aba.id)}
+          >
+            <span className="title">{aba.label}</span>
+          </button>
+        ))}
       </div>
       <div className="portfolio-content">
-        <TransitionGroup>
-          {selectedLink === "epc" && (
-            <CSSTransition
-              key="epc"
-              timeout={50}
-            >
-              <PortfolioEpc />
-            </CSSTransition>
-          )}
-          {selectedLink === "diversos" && (
-            <CSSTransition
-              key="diversos"
-              timeout={50}
-            >
-              <PortfolioDiversos />
-            </CSSTransition>
-          )}
-        </TransitionGroup>
+        {ABAS.map(({ id, Component }) => (
+          <div
+            key={id}
+            role="tabpanel"
+            id={`painel-${id}`}
+            aria-labelledby={`aba-${id}`}
+            hidden={selected !== id}
+          >
+            <Component />
+          </div>
+        ))}
       </div>
     </div>
   );

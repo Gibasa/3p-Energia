@@ -6,82 +6,83 @@ import {
   faLinkedin,
 } from "@fortawesome/free-brands-svg-icons";
 import { faEnvelope } from "@fortawesome/free-solid-svg-icons";
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
+import { CONTATO, FOOTER_LINKS } from "../../../nav";
+
+const SOCIAIS = [
+  { href: "https://www.facebook.com/3penergiasolar/?locale=pt_BR", icon: faFacebook, label: "Facebook da 3P Energia" },
+  { href: "https://www.instagram.com/3p.energia/", icon: faInstagram, label: "Instagram da 3P Energia" },
+  { href: "https://www.linkedin.com/company/3p-energia", icon: faLinkedin, label: "LinkedIn da 3P Energia" },
+];
 
 function Footer() {
-  const yearnow = () => {
-    const date = new Date();
-    const currentYear = date.getFullYear();
-    return currentYear;
-  };
-  const navigate = useNavigate();
-
-  const goTo = () => {
-    navigate("/contato/");
-  };
   return (
-    <div className="footer">
+    <footer className="footer">
       <div className="footer-main">
         <div className="footer-logo">
           <img
             src="/images/3p logo branco e laranja.png"
-            alt="3p logo"
+            alt="3P Energia"
+            width="314"
+            height="100"
             loading="lazy"
           />
         </div>
         <div className="footer-btns">
-          <div className="footer-btns-item" onClick={goTo}>
+          <Link to="/contato/" className="footer-btns-item">
             <FontAwesomeIcon icon={faEnvelope} className="footer-btns-icon" />
-            SOLICITE UM ORÇAMENTO{" "}
-          </div>
+            SOLICITE UM ORÇAMENTO
+          </Link>
         </div>
+        <nav className="footer-nav" aria-label="Links institucionais">
+          <ul>
+            {FOOTER_LINKS.map((l) => (
+              <li key={l.to}>
+                <Link to={l.to}>{l.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
         <div className="footer-contact">
           <div className="footer-map">
-            <div
-              dangerouslySetInnerHTML={{
-                __html:
-                  '<iframe width="325" height="150" src="https://www.openstreetmap.org/export/embed.html?bbox=-38.4506168961525%2C-12.9903821712143%2C-38.447186350822456%2C-12.988011656068782&amp;layer=mapnik" style="border: none"></iframe><br/><small><a href="https://www.openstreetmap.org/#map=19/-12.98920/-38.44890" target="_blank">Ver mapa maior</a></small>',
-              }}
-            ></div>
+            <iframe
+              title="Mapa da sede da 3P Energia em Salvador"
+              width="325"
+              height="150"
+              loading="lazy"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-38.4506168961525%2C-12.9903821712143%2C-38.447186350822456%2C-12.988011656068782&amp;layer=mapnik"
+              style={{ border: "none" }}
+            ></iframe>
+            <br />
+            <small>
+              <a href="https://www.openstreetmap.org/#map=19/-12.98920/-38.44890" target="_blank" rel="noopener noreferrer">
+                Ver mapa maior
+              </a>
+            </small>
           </div>
           <div className="footer-socials-phone">
             <div className="footer-socials">
-              <a
-                href="https://www.facebook.com/3penergiasolar/?locale=pt_BR"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FontAwesomeIcon icon={faFacebook} className="footer-icon" />
-              </a>
-              <a
-                href="https://www.instagram.com/3p.energia/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FontAwesomeIcon icon={faInstagram} className="footer-icon" />
-              </a>
-              <a
-                href="https://www.linkedin.com/company/3p-energia"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <FontAwesomeIcon icon={faLinkedin} className="footer-icon" />
-              </a>
+              {SOCIAIS.map((s) => (
+                <a key={s.href} href={s.href} target="_blank" rel="noopener noreferrer" aria-label={s.label}>
+                  <FontAwesomeIcon icon={s.icon} className="footer-icon" />
+                </a>
+              ))}
             </div>
-            <div className="footer-phone-adress">
-              <h3 className="footer-phone">+55 (71) 3241-5211</h3>
-              <h3 className="footer-adress">
-                Edifício Civil Towers, Torre Nimbus - 14º andar, Rua Arthur de
-                Azevêdo Machado, 1225 - Costa Azul, Salvador - BA, 41760-000
-              </h3>
-            </div>
+            <address className="footer-phone-adress">
+              <p className="footer-phone">
+                <a href={CONTATO.telefoneHref}>{CONTATO.telefone}</a>
+              </p>
+              <p className="footer-adress">
+                {CONTATO.endereco.join(", ")}
+              </p>
+            </address>
           </div>
         </div>
       </div>
       <div className="footer-copyright">
-        <p>Copyright {yearnow()}. 3P Energia - Todos os direitos reservados</p>
+        <p>Copyright {new Date().getFullYear()}. 3P Energia - Todos os direitos reservados</p>
       </div>
-    </div>
+    </footer>
   );
 }
 

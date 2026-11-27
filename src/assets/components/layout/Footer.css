@@ -8,7 +8,6 @@
 }
 
 .footer p,
-.footer h3,
 .footer span,
 .footer a {
   color: white !important;
@@ -65,6 +64,10 @@
   transition: background-color 0.3s ease;
 }
 
+a.footer-btns-item {
+  text-decoration: none;
+}
+
 .footer-btns-item:hover {
   background-color: #5de280;
 }
@@ -90,7 +93,7 @@
   padding-right: 20px;
 }
 
-.footer-adress h3 {
+.footer-adress {
   font-size: 0.85rem;
 }
 
@@ -129,7 +132,7 @@
   color: white;
 }
 
-.footer-phone-adress h3 {
+.footer-phone-adress p {
   font-size: 0.85rem;
   font-weight: 400;
 }
@@ -281,4 +284,35 @@
   .footer-logo {
     max-width: 15vw;
   }
+}
+.footer-phone-adress {
+  font-style: normal;
+  margin: 0;
+}
+
+.footer-phone-adress p {
+  margin-bottom: 0.5rem;
+}
+
+.footer-phone a {
+  text-decoration: none;
+}
+
+.footer-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+
+.footer-nav a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-nav a:hover {
+  text-decoration: underline;
 }

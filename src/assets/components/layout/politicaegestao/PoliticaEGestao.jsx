@@ -2,12 +2,8 @@ import "./PoliticaEGestao.css"
 import PEGHeader from "./PEGHeader"
 import PEGContent from "./PEGContent"
 import Seo from "../../Seo";
-import { useEffect } from "react";
 
 function PoliticaEGestao() {
-    useEffect(() => {
-        window.scrollTo(0, 0);
-    }, []); // Sem dependências
 
     return (
         <div>

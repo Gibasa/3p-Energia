@@ -1,6 +1,7 @@
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
-import { Navigate, Outlet } from "react-router-dom";
+import { useEffect } from "react";
+import { Navigate, Outlet, useLocation } from "react-router-dom";
 import Header from "./assets/components/layout/Header";
 import Footer from "./assets/components/layout/Footer";
 import Home from "./assets/components/layout/home/Home";
@@ -14,9 +15,26 @@ import TrabalheConosco from "./assets/components/layout/trabalheconosco/Trabalhe
 import NotFound from "./assets/components/layout/NotFound";
 import { LEGACY_REDIRECTS } from "./seo";
 
+// Ao trocar de página volta ao topo; com #ancora rola até a seção.
+function ScrollManager() {
+  const { pathname, hash } = useLocation();
+  useEffect(() => {
+    if (hash) {
+      const el = document.getElementById(decodeURIComponent(hash.slice(1)));
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+    }
+    window.scrollTo(0, 0);
+  }, [pathname, hash]);
+  return null;
+}
+
 function Layout() {
   return (
     <div className="app">
+      <ScrollManager />
       <Header />
       <Outlet />
       <Footer />

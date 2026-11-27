@@ -1,13 +1,7 @@
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import "./Video.css";
 
 function Video() {
-  const navigate = useNavigate();
-
-  const goTo = () => {
-    navigate("/portfolio/");
-  };
-
   const iframeOld = (
     <iframe
       width="100%"
@@ -57,9 +51,9 @@ function Video() {
       </div>
 
       <div className="video-btn-container">
-        <div className="video-btn" onClick={goTo}>
+        <Link to="/portfolio/" className="video-btn">
           <p>Conheça nosso portfólio</p>
-        </div>
+        </Link>
       </div>
     </div>
   );

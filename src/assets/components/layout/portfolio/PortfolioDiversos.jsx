@@ -61,7 +61,7 @@ function PortfolioDiversos() {
     <div className="portfolio-diversos">
       {Object.entries(portfolioDiversos).map(([id, item]) => (
         <div className="portfolio-cards-item" key={id}>
-          <img src={item.image} alt="" loading="lazy" />
+          <img src={item.image} alt={`Instalação de energia solar: ${item.h3}`} loading="lazy" />
           <div className="portfolio-cards-text">
             <h3>{item.h3}</h3>
             <div className="portfolio-cards-data">

@@ -3,7 +3,7 @@ import "./ContatoHeader.css";
 function ContatoHeader() {
   return (
     <div className="contato-header">
-      <h2>CONTATO</h2>  
+      <h1>CONTATO</h1>  
     </div>
   );
 }

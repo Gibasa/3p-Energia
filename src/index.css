@@ -50,3 +50,11 @@ strong,
 b {
   font-weight: 600;
 }
+/* Botões que são links reais (<a>) */
+a.home-btn,
+a.map-btn,
+a.video-btn,
+a.servicos-btn {
+  display: block;
+  text-decoration: none;
+}

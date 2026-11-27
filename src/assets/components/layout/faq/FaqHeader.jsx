@@ -3,7 +3,7 @@ import "./FaqHeader.css"
 function FaqHeader(){
     return(
         <div className="faq-header">
-            <h2>Perguntas Frequentes</h2>
+            <h1>Perguntas Frequentes</h1>
         </div>
     )
 }

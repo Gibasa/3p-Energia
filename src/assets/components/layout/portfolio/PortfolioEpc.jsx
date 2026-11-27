@@ -213,7 +213,7 @@ function PortfolioEpc() {
     <div className="portfolio-epc">
       {Object.entries(portfolioEpc).map(([id, item]) => (
         <div className="portfolio-cards-item" key={id}>
-          <img src={item.image} alt="" loading="lazy" />
+          <img src={item.image} alt={`${item.h3}, usina solar fotovoltaica implantada pela 3P Energia`} loading="lazy" />
           <div className="portfolio-epc-cards-text">
             <h3>{item.h3}</h3>
             <div className="portfolio-cards-data">

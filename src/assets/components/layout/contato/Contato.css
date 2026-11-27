@@ -11,7 +11,8 @@
     padding-top: 20vh;
 }
 
-.contato-text h3 {
+.contato-text h2 {
+    font-size: 1.5rem;
     color: #047060;
 }
 

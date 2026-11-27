@@ -6,6 +6,12 @@
       "runtimeExecutable": "npx",
       "runtimeArgs": ["vite", "preview", "--port", "4173", "--strictPort"],
       "port": 4173
+    },
+    {
+      "name": "ssr-dev",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite-react-ssg", "dev"],
+      "port": 5173
     }
   ]
 }

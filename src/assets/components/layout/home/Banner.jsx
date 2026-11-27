@@ -1,14 +1,7 @@
-import { useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import "./Banner.css";
 
 function Banner() {
-  const navigate = useNavigate();
-
-  const handleContatoClick = () => {
-    navigate("/contato/");
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
   return (
     <div className="banner">
       <video muted autoPlay loop poster="/images/3P.2023.12 - FOTO HOME.png" >
@@ -20,9 +13,9 @@ function Banner() {
         <h1>
           Geração, transmissão, distribuição <br />e armazenamento de energia
         </h1>
-        <div className="btn-sm home-btn" onClick={handleContatoClick}>
+        <Link to="/contato/" className="btn-sm home-btn">
           <p>Solicite um diagnóstico técnico<br /> da sua operação</p>
-        </div>
+        </Link>
       </div>
     </div>
   );

@@ -173,3 +173,19 @@
     width: 40vw;
   }
 }
+/* Abas são <button>: sobrescreve a cor branca global dos botões */
+.portfolio-menu-link,
+.portfolio-menu-link * {
+  color: #047060 !important;
+  padding: 0.2rem 0;
+}
+
+.portfolio-menu-link.selected,
+.portfolio-menu-link.selected * {
+  color: white !important;
+}
+
+.portfolio-menu-link:focus-visible {
+  outline: 3px solid #bd791a;
+  outline-offset: 2px;
+}

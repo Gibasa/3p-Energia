@@ -1,14 +1,18 @@
 import "./Servicos.css";
+import { Link } from "react-router-dom";
 import ServicosCards from "./ServicosCards";
 
 function Servicos() {
   return (
-    <div className="servicos">
-      <h3>Nossos Serviços</h3>
-      <div className="servicos-about">        
-        <ServicosCards/>
+    <section className="servicos">
+      <h2>Nossos Serviços</h2>
+      <div className="servicos-about">
+        <ServicosCards />
+        <Link to="/solucoes/" className="servicos-btn">
+          Conheça todas as soluções
+        </Link>
       </div>
-    </div>
+    </section>
   );
 }
 
