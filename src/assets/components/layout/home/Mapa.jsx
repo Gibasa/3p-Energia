@@ -6,7 +6,7 @@ function Mapa() {
   const navigate = useNavigate();
 
   const goTo = () => {
-    navigate("/portfolio");
+    navigate("/portfolio/");
   };
 
   return (
@@ -14,7 +14,7 @@ function Mapa() {
       <div className="text-map">
 
         <div className="destaque-potencia">
-          <img src="./images/125 completo.png" alt="125 MWp" className="destaque-img" />
+          <img src="/images/125 completo.png" alt="125 MWp" className="destaque-img" />
         </div>
         <p className="texto-destaque">
           de potência instalada, garantindo excelência na gestão e execução de obras em todo o país.
@@ -23,7 +23,7 @@ function Mapa() {
           <p>Conheça nosso portfólio</p>
         </div>
       </div>
-      <img src="./images/mapa do brasil.webp" alt="Mapa do Brasil" loading="lazy" className="map-image" />
+      <img src="/images/mapa do brasil.webp" alt="Mapa do Brasil" loading="lazy" className="map-image" />
     </div>
   );
 }

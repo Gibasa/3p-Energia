@@ -6,7 +6,7 @@ function ServicosCards() {
   const servicos = [
     {
       titulo: "Energia Solar",
-      imagem: "./images/servicos/FULL EPC-BOS-BOT.jpeg", // Usando imagem do EPC
+      imagem: "/images/servicos/FULL EPC-BOS-BOT.jpeg", // Usando imagem do EPC
       texto: (
         <ul>
           <li>
@@ -23,7 +23,7 @@ function ServicosCards() {
     },
     {
       titulo: "BESS (Armazenamento de Energia)",
-      imagem: "./images/servicos/BESS.webp",
+      imagem: "/images/servicos/BESS.webp",
       texto: (
         <ul>
           <li>
@@ -40,7 +40,7 @@ function ServicosCards() {
     },
     {
       titulo: "Alta Tensão",
-      imagem: "./images/servicos/SERVIÇOS - SUBESTAÇÃO.webp",
+      imagem: "/images/servicos/SERVIÇOS - SUBESTAÇÃO.webp",
       texto: (
         <ul>
           <li>
@@ -57,7 +57,7 @@ function ServicosCards() {
     },
     {
       titulo: "Mercado Livre de Energia",
-      imagem: "./images/servicos/MERCADO LIVRE DE ENERGIA.jpg",
+      imagem: "/images/servicos/MERCADO LIVRE DE ENERGIA.jpg",
       texto: (
         <ul>
           <li>
@@ -74,7 +74,7 @@ function ServicosCards() {
     },
     {
       titulo: "O&M (Operação e Manutenção)",
-      imagem: "./images/servicos/O&M.jpg",
+      imagem: "/images/servicos/O&M.jpg",
       texto: (
         <ul>
           <li>
@@ -91,7 +91,7 @@ function ServicosCards() {
     },
     {
       titulo: "Eletromobilidade",
-      imagem: "./images/servicos/ELETROMOBILIDADE.jpg",
+      imagem: "/images/servicos/ELETROMOBILIDADE.jpg",
       texto: (
         <ul>
           <li>

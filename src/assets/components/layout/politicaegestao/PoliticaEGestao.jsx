@@ -1,7 +1,7 @@
 import "./PoliticaEGestao.css"
 import PEGHeader from "./PEGHeader"
 import PEGContent from "./PEGContent"
-import { Helmet } from "react-helmet-async"
+import Seo from "../../Seo";
 import { useEffect } from "react";
 
 function PoliticaEGestao() {
@@ -11,10 +11,7 @@ function PoliticaEGestao() {
 
     return (
         <div>
-            <Helmet>
-                <title>Política e Gestão - 3P Energia</title>
-                <meta name="description" content="Conheça as políticas de qualidade, segurança do trabalho e responsabilidade socioambiental da 3P Energia." />
-            </Helmet>
+            <Seo page="politicaEGestao" />
             <PEGHeader />
             <PEGContent />
         </div>

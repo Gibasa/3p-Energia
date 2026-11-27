@@ -3,26 +3,28 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Links antigos do HashRouter (/#/portfolio) não chegam ao servidor:
+      // redireciona para a URL real antes de carregar o site.
+      (function () {
+        var h = location.hash;
+        if (h.indexOf("#/") !== 0) return;
+        var legacy = { "/politicaegestao": "/politica-e-gestao/", "/faq": "/perguntas-frequentes/" };
+        var path = h.slice(1).split("?")[0].replace(/\/+$/, "");
+        var dest = legacy[path] || (path ? path + "/" : "/");
+        location.replace(dest);
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <meta name="description" content="A 3P Energia é uma empresa especializada em soluções de eficiência energética e energia solar. Projetos personalizados para empresas e residências, proporcionando economia e sustentabilidade." />
-    
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="3P Energia | Soluções em Energia Solar e Eficiência" />
-    <meta property="og:description" content="Empresa especializada em soluções de eficiência energética e energia solar. Projetos personalizados para redução de custos e impacto ambiental." />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://www.3penergia.com.br/" />
-    <meta property="og:image" content="https://www.3penergia.com.br/images/logo_3p.png" />
-    
     <link
       href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="icon" type="image/png" href="/images/FAVICON 3P.png" />
-    <title>3P Energia | Soluções em Energia Solar e Eficiência</title>
   </head>
   <body>
     <div id="root"></div>
-    <script type="module" src="/src/main.jsx" async></script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

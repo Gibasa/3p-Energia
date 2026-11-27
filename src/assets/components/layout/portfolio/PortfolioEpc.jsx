@@ -9,7 +9,7 @@ function PortfolioEpc() {
   const portfolioEpc = [
     {
       id: 1,
-      image: "./images/portfolio/epc/UFV PE II.png",
+      image: "/images/portfolio/epc/UFV PE II.png",
       h3: "UFV PE II",
       p1: "3.400 kWp",
       p2: "9.720",
@@ -17,7 +17,7 @@ function PortfolioEpc() {
     },
     {
       id: 2,
-      image: "./images/portfolio/epc/Caatinga 1.jpg",
+      image: "/images/portfolio/epc/Caatinga 1.jpg",
       h3: "UFV CAATINGA I",
       p1: "3.366,18 kWp",
       p2: "6.264",
@@ -25,7 +25,7 @@ function PortfolioEpc() {
     },
     {
       id: 3,
-      image: "./images/portfolio/epc/Caatinga II.jpg",
+      image: "/images/portfolio/epc/Caatinga II.jpg",
       h3: "UFV CAATINGA II",
       p1: "3.319,92 kWp",
       p2: "6.264",
@@ -33,7 +33,7 @@ function PortfolioEpc() {
     },
     {
       id: 4,
-      image: "./images/portfolio/epc/UFV LEM (1).jpeg",
+      image: "/images/portfolio/epc/UFV LEM (1).jpeg",
       h3: "UFV LEM",
       p1: "2.999 kWp",
       p2: "8.820",
@@ -41,7 +41,7 @@ function PortfolioEpc() {
     },
     {
       id: 5,
-      image: "./images/portfolio/epc/UFV CAMPESTRE.jpeg",
+      image: "/images/portfolio/epc/UFV CAMPESTRE.jpeg",
       h3: "UFV CAMPESTRE I e II",
       p1: "2.751 kWp",
       p2: "4.200",
@@ -49,7 +49,7 @@ function PortfolioEpc() {
     },
     {
       id: 6,
-      image: "./images/portfolio/epc/UFV JOSÉ BONIFÁCIO.png",
+      image: "/images/portfolio/epc/UFV JOSÉ BONIFÁCIO.png",
       h3: "UFV JOSÉ BONIFÁCIO I",
       p1: "1.474,20 kWp",
       p2: "2.520",
@@ -57,7 +57,7 @@ function PortfolioEpc() {
     },
     {
       id: 7,
-      image: "./images/portfolio/epc/UFV SANTA CRUZ DO SUL.jpg",
+      image: "/images/portfolio/epc/UFV SANTA CRUZ DO SUL.jpg",
       h3: "UFV SANTA CRUZ DO SUL I",
       p1: "1.416,10 kWp",
       p2: "2.380",
@@ -65,7 +65,7 @@ function PortfolioEpc() {
     },
     {
       id: 8,
-      image: "./images/portfolio/epc/UFV VENÂNCIO AIRES I.JPG",
+      image: "/images/portfolio/epc/UFV VENÂNCIO AIRES I.JPG",
       h3: "UFV VENÂNCIO AIRES I",
       p1: "1.416,10 kWp",
       p2: "2.380",
@@ -73,7 +73,7 @@ function PortfolioEpc() {
     },
     {
       id: 9,
-      image: "./images/portfolio/epc/UFV VENÂNCIO AIRES III.JPG",
+      image: "/images/portfolio/epc/UFV VENÂNCIO AIRES III.JPG",
       h3: "UFV VENÂNCIO AIRES III",
       p1: "1.416,10 kWp",
       p2: "2.380",
@@ -81,7 +81,7 @@ function PortfolioEpc() {
     },
     {
       id: 10,
-      image: "./images/portfolio/epc/ALTO DO PARANÁ.jpeg",
+      image: "/images/portfolio/epc/ALTO DO PARANÁ.jpeg",
       h3: "UFV ALTO PARANÁ",
       p1: "1.404,20 kWp",
       p2: "2.380",
@@ -89,7 +89,7 @@ function PortfolioEpc() {
     },
     {
       id: 11,
-      image: "./images/portfolio/epc/MONDAÍ.jpeg",
+      image: "/images/portfolio/epc/MONDAÍ.jpeg",
       h3: "UFV MONDÁI I",
       p1: "1.404,20 kWp",
       p2: "2.380",
@@ -97,7 +97,7 @@ function PortfolioEpc() {
     },
     {
       id: 12,
-      image: "./images/portfolio/epc/GUAIBA (8).jpeg",
+      image: "/images/portfolio/epc/GUAIBA (8).jpeg",
       h3: "UFV GUAIBA I",
       p1: "840 kWp",
       p2: "1.428",
@@ -105,7 +105,7 @@ function PortfolioEpc() {
     },
     {
       id: 13,
-      image: "./images/portfolio/epc/UFRB.jpeg",
+      image: "/images/portfolio/epc/UFRB.jpeg",
       h3: "UFV UFRB CRUZ DAS ALMAS",
       p1: "486,72 kWp",
       p2: "1.352",
@@ -113,7 +113,7 @@ function PortfolioEpc() {
     },
     {
       id: 14,
-      image: "./images/portfolio/epc/UFV JUAZEIRO.jpg",
+      image: "/images/portfolio/epc/UFV JUAZEIRO.jpg",
       h3: "UFV JUAZEIRO",
       p1: "7.021,00 kWp",
       p2: "11.900",
@@ -121,7 +121,7 @@ function PortfolioEpc() {
     },
     {
       id: 15,
-      image: "./images/portfolio/epc/UFV HORIZONTE.jpg",
+      image: "/images/portfolio/epc/UFV HORIZONTE.jpg",
       h3: "UFV HORIZONTE",
       p1: "2.702,70 kWp",
       p2: "5.916",
@@ -129,7 +129,7 @@ function PortfolioEpc() {
     },
     {
       id: 16,
-      image: "./images/portfolio/epc/UFV FRANCISCO SANTOS.JPG",
+      image: "/images/portfolio/epc/UFV FRANCISCO SANTOS.JPG",
       h3: "UFV FRANCISCO SANTOS I e II",
       p1: "2.644,8 kWp",
       p2: "4.640",
@@ -137,7 +137,7 @@ function PortfolioEpc() {
     },
     {
       id: 17,
-      image: "./images/portfolio/epc/UFV TEOFILANDIA.jpeg",
+      image: "/images/portfolio/epc/UFV TEOFILANDIA.jpeg",
       h3: "UFV TEOFILANDIA",
       p1: "2.626,56 kWp",
       p2: "4.864",
@@ -145,7 +145,7 @@ function PortfolioEpc() {
     },
     {
       id: 18,
-      image: "./images/portfolio/epc/SOBRADINHO.jpg",
+      image: "/images/portfolio/epc/SOBRADINHO.jpg",
       h3: "UFV SOBRADINHO",
       p1: "3.939,8 kWp",
       p2: "7.296",
@@ -153,7 +153,7 @@ function PortfolioEpc() {
     },
     {
       id: 19,
-      image: "./images/portfolio/epc/UFV Petrolina.jpg",
+      image: "/images/portfolio/epc/UFV Petrolina.jpg",
       h3: "UFV PETROLINA",
       p1: "3.306,00 kWp",
       p2: "5.568",
@@ -161,7 +161,7 @@ function PortfolioEpc() {
     },
     {
       id: 20,
-      image: "./images/portfolio/epc/JAGUARIBE I E II.jpeg",
+      image: "/images/portfolio/epc/JAGUARIBE I E II.jpeg",
       h3: "UFV JAGUARIBE I & II",
       p1: "6.804,00 kWp",
       p2: "9.720",
@@ -169,7 +169,7 @@ function PortfolioEpc() {
     },
     {
       id: 21,
-      image: "./images/portfolio/epc/SURUBIM.jpeg",
+      image: "/images/portfolio/epc/SURUBIM.jpeg",
       h3: "UFV SURUBIM",
       p1: "3.335,00 kWp",
       p2: "5.800",
@@ -177,7 +177,7 @@ function PortfolioEpc() {
     },
     {
       id: 22,
-      image: "./images/portfolio/epc/CARACARÁ.png",
+      image: "/images/portfolio/epc/CARACARÁ.png",
       h3: "UFV CARACARÁ",
       p1: "3.301,20 kWp",
       p2: "5.040",
@@ -185,7 +185,7 @@ function PortfolioEpc() {
     },
     {
       id: 23,
-      image: "./images/portfolio/epc/CAATINGA VI.jpeg",
+      image: "/images/portfolio/epc/CAATINGA VI.jpeg",
       h3: "UFV CAATINGA VI",
       p1: "3.219,00 kWp",
       p2: "5.800",
@@ -193,7 +193,7 @@ function PortfolioEpc() {
     },
     {
       id: 24,
-      image: "./images/portfolio/epc/CAATINGA 7.jpeg",
+      image: "/images/portfolio/epc/CAATINGA 7.jpeg",
       h3: "UFV CAATINGA VII",
       p1: "3.220,00 kWp",
       p2: "5.600",
@@ -201,7 +201,7 @@ function PortfolioEpc() {
     },
     {
       id: 25,
-      image: "./images/portfolio/epc/Lem.jpeg",
+      image: "/images/portfolio/epc/Lem.jpeg",
       h3: "UFV LEM",
       p1: "3.335,00 kWp",
       p2: "5.800",

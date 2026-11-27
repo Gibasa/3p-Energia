@@ -1,7 +1,5 @@
 import { useState, useEffect } from "react";
-import Container from "react-bootstrap/Container";
-import Nav from "react-bootstrap/Nav";
-import Navbar from "react-bootstrap/Navbar";
+import { Container, Nav, Navbar } from "react-bootstrap";
 import { Link } from "react-router-dom";
 import { useLocation } from 'react-router-dom';
 import "./Header.css"
@@ -53,9 +51,9 @@ function Header() {
         <Navbar.Collapse id="basic-navbar-nav" in={expanded}>
           <Nav className="mx-auto header-links">
             <Nav.Link as={Link} className={`header-link ${currentPath === '/' ? 'active' : ''}`} to="/" onClick={handleNavItemClick}>Home</Nav.Link>
-            <Nav.Link as={Link} className={`header-link ${currentPath === '/portfolio' ? 'active' : ''}`} to="/portfolio" onClick={handleNavItemClick} >Portfólio</Nav.Link>            
-            <Nav.Link as={Link} className={`header-link ${currentPath === '/politicaegestao' ? 'active' : ''}`} to="/politicaegestao" onClick={handleNavItemClick} >Política e Gestão</Nav.Link>            
-            <Nav.Link as={Link} className={`header-link ${currentPath === '/contato' ? 'active' : ''}`} to="/contato" onClick={handleNavItemClick} >Contato</Nav.Link>  
+            <Nav.Link as={Link} className={`header-link ${currentPath === '/portfolio/' ? 'active' : ''}`} to="/portfolio/" onClick={handleNavItemClick} >Portfólio</Nav.Link>            
+            <Nav.Link as={Link} className={`header-link ${currentPath === '/politica-e-gestao/' ? 'active' : ''}`} to="/politica-e-gestao/" onClick={handleNavItemClick} >Política e Gestão</Nav.Link>            
+            <Nav.Link as={Link} className={`header-link ${currentPath === '/contato/' ? 'active' : ''}`} to="/contato/" onClick={handleNavItemClick} >Contato</Nav.Link>  
           </Nav>       
         </Navbar.Collapse>
       </Container>

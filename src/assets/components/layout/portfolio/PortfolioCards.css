@@ -28,7 +28,7 @@
 }
 
 .portfolio-cards-item {
-  flex: 0 0 calc(33.33%-2vw);
+  flex: 0 0 calc(33.33% - 2vw);
   margin: 70px 10px;
   display: flex;
   position: relative;

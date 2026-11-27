@@ -1,0 +1,39 @@
+.page-header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 5vh 10vw 2vh 10vw;
+  color: #047060;
+  position: relative;
+  top: 13vh;
+  width: 100%;
+  min-height: 20vh;
+  z-index: 1;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  text-decoration: underline;
+  text-decoration-color: #bd791a;
+  text-underline-offset: 20px;
+  line-height: 1.6;
+}
+
+.page-body {
+  padding: 18vh 10vw 10vh 10vw;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.page-body p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 599px) {
+  .page-header h1 {
+    font-size: 2rem;
+  }
+}

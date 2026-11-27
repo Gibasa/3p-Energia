@@ -5,7 +5,7 @@ function Video() {
   const navigate = useNavigate();
 
   const goTo = () => {
-    navigate("/portfolio");
+    navigate("/portfolio/");
   };
 
   const iframeOld = (

@@ -17,14 +17,14 @@ function Footer() {
   const navigate = useNavigate();
 
   const goTo = () => {
-    navigate("/contato");
+    navigate("/contato/");
   };
   return (
     <div className="footer">
       <div className="footer-main">
         <div className="footer-logo">
           <img
-            src="./images/3p logo branco e laranja.png"
+            src="/images/3p logo branco e laranja.png"
             alt="3p logo"
             loading="lazy"
           />

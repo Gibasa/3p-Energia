@@ -23,7 +23,7 @@ function Clientes() {
   const imagensCarousel = numeros.map((n) => (
     <Carousel.Item key={n}>
       <img
-        src={`./images/clientes/${n}.png`}
+        src={`/images/clientes/${n}.png`}
         alt={`Cliente e Parceiro ${n} da 3P Energia`}
         className="d-block"
         loading="lazy"
@@ -33,7 +33,7 @@ function Clientes() {
   const imagens = numeros.map((n) => (
     <img
       key={n}
-      src={`./images/clientes/${n}.png`}
+      src={`/images/clientes/${n}.png`}
       alt={`Cliente e Parceiro ${n} da 3P Energia`}
       className="d-block w-100"
     />
