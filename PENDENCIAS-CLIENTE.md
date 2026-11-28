@@ -24,6 +24,8 @@ O que a 3P precisa enviar ou confirmar para concluir os ajustes do PDF "Ajustes 
 - [ ] **WhatsApp**: o número, caso o site deva ter link de WhatsApp (o clique conta como conversão no item 5).
 - [ ] **Hospedagem Locaweb**: se o plano é Linux ou Windows (define `.htaccess` ou `web.config`) e o acesso FTP.
 - [ ] **Trabalhe conosco**: o e-mail que deve receber os currículos.
+- [ ] **Trabalhe conosco, envio do currículo (decidir com o acesso à Locaweb)**: script PHP na própria Locaweb, se o plano for Linux com PHP (sem custo extra), ou EmailJS Professional (US$ 15/mês, anexo até 2 MB). O plano gratuito atual do EmailJS não comporta anexos de currículo.
+- [ ] **Texto do aceite LGPD** do formulário Trabalhe conosco: não está no PDF. Precisa da redação aprovada pela 3P, de preferência validada pelo jurídico.
 
 ## Itens [AGUARDAR] do PDF
 
