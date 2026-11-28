@@ -12,6 +12,13 @@
       "runtimeExecutable": "npx",
       "runtimeArgs": ["vite-react-ssg", "dev"],
       "port": 5173
+    },
+    {
+      "name": "preview-ghpages",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "preview", "--base", "/3p-Energia/", "--port", "4175", "--strictPort"],
+      "port": 4175,
+      "url": "http://localhost:4175"
     }
   ]
 }

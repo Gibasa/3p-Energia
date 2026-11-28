@@ -1,4 +1,4 @@
-import { dims } from "../../../../imagens";
+import { dims, url } from "../../../../imagens";
 import "./ServicosCards.css";
 import { Link } from "react-router-dom";
 
@@ -58,7 +58,7 @@ function ServicosCards() {
           {/* O card inteiro é o link para a seção do serviço */}
           <Link to={`/solucoes/#${servico.id}`} className="card-link">
             <div className="card-image">
-              <img src={servico.imagem} alt={servico.alt} {...dims(servico.imagem)} loading="lazy" />
+              <img src={url(servico.imagem)} alt={servico.alt} {...dims(servico.imagem)} loading="lazy" />
               <div className="card-title">
                 <h3>{servico.titulo}</h3>
               </div>

@@ -9,10 +9,11 @@
       (function () {
         var h = location.hash;
         if (h.indexOf("#/") !== 0) return;
+        var base = "%BASE_URL%".replace(/\/$/, ""); // "" no build normal
         var legacy = { "/politicaegestao": "/politica-e-gestao/", "/faq": "/perguntas-frequentes/" };
         var path = h.slice(1).split("?")[0].replace(/\/+$/, "");
         var dest = legacy[path] || (path ? path + "/" : "/");
-        location.replace(dest);
+        location.replace(base + dest);
       })();
     </script>
     <script>

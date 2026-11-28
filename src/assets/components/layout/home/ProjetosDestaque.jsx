@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { dims } from "../../../../imagens";
+import { dims, url } from "../../../../imagens";
 import "./ProjetosDestaque.css";
 
 // Projetos em destaque (PDF): substituem os cards UFV PE II e Sistema BESS CT.
@@ -35,7 +35,7 @@ function ProjetosDestaque() {
           <article className={`projeto ${p.imagem ? "" : "projeto-sem-foto"}`} key={p.nome}>
             <Link to="/portfolio/" className="projeto-link">
               {p.imagem && (
-                <img className="projeto-foto" src={p.imagem} alt={p.alt} {...dims(p.imagem)} loading="lazy" />
+                <img className="projeto-foto" src={url(p.imagem)} alt={p.alt} {...dims(p.imagem)} loading="lazy" />
               )}
               <div className="projeto-texto">
                 <span className="projeto-categoria">{p.categoria}</span>

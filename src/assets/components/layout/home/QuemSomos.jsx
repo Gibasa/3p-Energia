@@ -1,11 +1,12 @@
 import "./QuemSomos.css";
+import { url } from "../../../../imagens";
 import { Link } from "react-router-dom";
 import { QUEM_SOMOS } from "../../../../conteudo/quemSomos";
 
 function QuemSomos() {
   return (
     <div className="quem-somos" id="quemsomos">
-      <img src="/images/quem-somos-3p.webp" alt="3P Energia: Propósito, Performance e Preservação" width="1600" height="869" loading="lazy" />
+      <img src={url("/images/quem-somos-3p.webp")} alt="3P Energia: Propósito, Performance e Preservação" width="1600" height="869" loading="lazy" />
       <div className="text">
         <h2>Quem Somos</h2>
         {/* Texto do PDF, o mesmo da página Sobre */}

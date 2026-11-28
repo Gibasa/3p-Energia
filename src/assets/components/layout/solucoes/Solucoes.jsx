@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import Seo from "../../Seo";
 import PageHeader from "../PageHeader";
-import { dims } from "../../../../imagens";
+import { dims, url } from "../../../../imagens";
 import { ABERTURA, SECOES } from "./conteudo";
 import { confirmado } from "../../../../conteudo/aguardar";
 import "./Solucoes.css";
@@ -21,7 +21,7 @@ function Solucoes() {
           <section className="solucao" id={s.id} key={s.id}>
             <img
               className="solucao-foto"
-              src={s.imagem}
+              src={url(s.imagem)}
               alt={s.alt}
               {...dims(s.imagem)}
               loading={i === 0 ? "eager" : "lazy"}

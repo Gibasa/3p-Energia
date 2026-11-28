@@ -5,7 +5,9 @@ import { LEGACY_REDIRECTS } from "./src/seo.js";
 
 export default defineConfig({
   plugins: [react()],
-  base: "/",
+  // Build normal (Locaweb): "/". Prévia no GitHub Pages: "/3p-Energia/",
+  // definido por scripts/build-ghpages.mjs.
+  base: process.env.VITE_BASE || "/",
   ssgOptions: {
     entry: "src/main.jsx",
     // /portfolio/ -> dist/portfolio/index.html (servido direto pelo Apache)

@@ -3,7 +3,7 @@ import { useState } from "react";
 import Form from "../Form";
 import PageHeader from "../PageHeader";
 import Seo from "../../Seo";
-import { dims } from "../../../../imagens";
+import { dims, url } from "../../../../imagens";
 import { ABERTURA, CASES, OUTROS } from "./conteudo";
 
 const VAZIO = "—"; // dado [AGUARDAR] ainda não informado
@@ -29,7 +29,7 @@ function Portfolio() {
                 {c.imagem && (
                   <img
                     className="case-foto"
-                    src={c.imagem}
+                    src={url(c.imagem)}
                     alt={c.alt}
                     {...dims(c.imagem)}
                     loading={i < 3 ? "eager" : "lazy"}

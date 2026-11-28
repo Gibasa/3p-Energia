@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { url } from "../../../../imagens";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faLeaf, faBolt, faLightbulb } from "@fortawesome/free-solid-svg-icons";
 
@@ -26,7 +27,7 @@ function Mapa() {
           <p>Conheça nosso portfólio</p>
         </Link>
       </div>
-      <img src="/images/mapa-brasil.webp" alt="Mapa do Brasil com os estados onde a 3P Energia tem obras" width="494" height="506" className="map-image" />
+      <img src={url("/images/mapa-brasil.webp")} alt="Mapa do Brasil com os estados onde a 3P Energia tem obras" width="494" height="506" className="map-image" />
     </div>
   );
 }

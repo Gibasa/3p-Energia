@@ -1,13 +1,14 @@
 import { Link } from "react-router-dom";
+import { url } from "../../../../imagens";
 import "./Banner.css";
 
 function Banner() {
   return (
     <div className="banner">
-      <video muted autoPlay loop poster="/images/3P.2023.12 - FOTO HOME.png" >
+      <video muted autoPlay loop poster={url("/images/3P.2023.12 - FOTO HOME.png")} >
         {/* TODO: Substituir vídeo (ainda em produção) */}
-        <source src="/images/banner-video.webm" type="video/webm" />
-        <source src="/images/banner-video.mp4" type="video/mp4" />
+        <source src={url("/images/banner-video.webm")} type="video/webm" />
+        <source src={url("/images/banner-video.mp4")} type="video/mp4" />
       </video>
       <div className="banner-box">
         <h1>

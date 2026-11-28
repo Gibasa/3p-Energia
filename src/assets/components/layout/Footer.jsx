@@ -1,4 +1,5 @@
 import "./Footer.css";
+import { url } from "../../../imagens";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faFacebook,
@@ -21,7 +22,7 @@ function Footer() {
       <div className="footer-main">
         <div className="footer-logo">
           <img
-            src="/images/logo-3p-branco.svg"
+            src={url("/images/logo-3p-branco.svg")}
             alt="3P Energia"
             width="314"
             height="100"
