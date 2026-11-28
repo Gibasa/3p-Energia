@@ -26,7 +26,7 @@ function Mapa() {
           <p>Conheça nosso portfólio</p>
         </Link>
       </div>
-      <img src="/images/mapa-brasil.webp" alt="Mapa do Brasil com os estados onde a 3P Energia tem obras" width="494" height="506" loading="lazy" className="map-image" />
+      <img src="/images/mapa-brasil.webp" alt="Mapa do Brasil com os estados onde a 3P Energia tem obras" width="494" height="506" className="map-image" />
     </div>
   );
 }
