@@ -45,7 +45,7 @@ function Clientes() {
 
   return (
     <div className="clientes">
-      <h2>Nossos Clientes:</h2>
+      <h2>Empresas atendidas</h2>
       <div className="clientes-images">
         {isMobile ? <Carousel interval={2000}>{imagensCarousel}</Carousel> : imagens}
       </div>

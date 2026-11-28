@@ -13,8 +13,13 @@ function Banner() {
         <h1>
           Geração, transmissão, distribuição <br />e armazenamento de energia
         </h1>
+        {/* Subtítulo e botão: textos do PDF de ajustes */}
+        <p className="banner-subtitulo">
+          Engenharia, implantação e operação de ativos de energia para empresas,
+          investidores e concessionárias.
+        </p>
         <Link to="/contato/" className="btn-sm home-btn">
-          <p>Solicite um diagnóstico técnico<br /> da sua operação</p>
+          <p>Solicite um diagnóstico técnico</p>
         </Link>
       </div>
     </div>
