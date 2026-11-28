@@ -15,6 +15,7 @@ O que a 3P precisa enviar ou confirmar para concluir os ajustes do PDF "Ajustes 
 ## Revisão da designer
 
 - [ ] **Página Soluções**: aprovada provisoriamente. Falta o parecer da designer sobre o layout: foto e texto lado a lado alternando o lado, fotos com a altura do texto a partir de 1200 px e o texto dos botões "Fale com a 3P sobre…".
+- [ ] **Tamanho do título da página Soluções**: o texto do H1 é o do PDF e deve ser mantido ("Soluções em geração, transmissão, distribuição e armazenamento de energia"). Por ser longo, ocupa duas linhas grandes no desktop com a fonte atual (3rem, a mesma dos títulos curtos). Avaliar se a fonte deve ser reduzida.
 
 ## Acessos e dados
 
