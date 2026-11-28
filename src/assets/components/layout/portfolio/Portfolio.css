@@ -1,6 +1,178 @@
-.portfolio{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+.portfolio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.portfolio-body {
+  width: 100%;
+  max-width: 1200px;
+}
+
+.portfolio-abertura {
+  max-width: 850px;
+  margin: 0 auto 4rem;
+  text-align: center;
+}
+
+.portfolio-titulo {
+  color: #047060;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+/* Cases em destaque: foto + ficha */
+.cases {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.case {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.case-foto {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* Sem foto ainda: card só com a ficha, com faixa verde no topo */
+.case-sem-foto {
+  border-top: 6px solid #047060;
+}
+
+.case-ficha {
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.case-categoria {
+  display: inline-block;
+  background-color: #bd791a;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.case-ficha h3 {
+  font-size: 1.3rem;
+  color: #047060;
+  margin-bottom: 0.25rem;
+}
+
+.case-local {
+  font-size: 0.95rem;
+  margin-bottom: 0.75rem;
+}
+
+.case-ficha ul {
+  padding-left: 1.1rem;
+  margin: 0;
+}
+
+.case-ficha li {
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.case-ficha li::marker {
+  color: #bd791a;
+}
+
+/* Ver outros cases */
+.outros {
+  margin: 3.5rem 0 4rem;
+  text-align: center;
+}
+
+button.outros-btn {
+  background-color: #047060;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem 1.75rem;
+  font-weight: 600;
+  margin-bottom: 2.5rem;
+  transition: background-color 0.3s ease;
+}
+
+button.outros-btn:hover {
+  background-color: #5de280;
+}
+
+.outros-tabela {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.outros-tabela th,
+.outros-tabela td {
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid #e3e3e3;
+  font-size: 0.95rem;
+  color: #616160;
+}
+
+.outros-tabela thead th {
+  color: #047060;
+  font-weight: 600;
+  border-bottom: 2px solid #bd791a;
+}
+
+.outros-tabela tbody th {
+  font-weight: 600;
+  color: #047060;
+}
+
+@media (max-width: 991px) {
+  .cases {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 599px) {
+  .cases {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-titulo {
+    font-size: 1.6rem;
+  }
+
+  /* Tabela vira uma lista de blocos no celular */
+  .outros-tabela thead {
+    display: none;
+  }
+
+  .outros-tabela tr {
+    display: block;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #e3e3e3;
+  }
+
+  .outros-tabela th,
+  .outros-tabela td {
+    display: block;
+    border: none;
+    padding: 0.1rem 0;
+  }
+
+  .outros-tabela td::before {
+    content: attr(data-rotulo) ": ";
+    font-weight: 600;
+  }
 }

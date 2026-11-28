@@ -38,4 +38,6 @@ Enquanto não forem confirmados, ficam fora do site. O controle está centraliza
 - [ ] **Potência do FV nos cards de BESS.**
 - [ ] **UFV Jaguaribe I e II**: potência.
 - [ ] **Otima BRT (rooftop) e Hospital da Mulher (rooftop)**: ano e potência.
+- [ ] **UFV LEM duplicada**: havia dois cards. Ficou o de 2.999 kWp (8.820 módulos) e saiu o de 3.335 kWp, que repetia exatamente os dados da UFV Surubim. Confirmar se está certo.
+- [ ] **Aba Varejo do portfólio removida**, seguindo o PDF: Comerciais, Residencial, Colégios e Escolas, Hospitais e Clínicas, Condomínios, Obras Sociais I. Dulce e Industrial. Confirmar se a 3P concorda em tirar esse conteúdo.
 - [ ] **Usinas que já estão no site** (Sobradinho, Petrolina, Surubim, Caracará, Caatinga VI e VII, LEM, Campestre, Horizonte, Francisco Santos, Venâncio Aires I e III, Guaíba e UFRB): local e ano.
