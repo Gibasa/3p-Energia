@@ -1,0 +1,23 @@
+{
+  "_client-lad-RpGX.js": {
+    "file": "assets/client-lad-RpGX.js",
+    "name": "client",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/app-C_TcaN0w.js",
+    "name": "app",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "_client-lad-RpGX.js",
+      "_client-lad-RpGX.js"
+    ],
+    "css": [
+      "assets/app-DQ9pIwtD.css"
+    ]
+  }
+}
