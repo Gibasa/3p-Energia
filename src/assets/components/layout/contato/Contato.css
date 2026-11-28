@@ -72,3 +72,8 @@
         width: 80%;
     }
 }
+/* Telefone é link (tel:) para a conversão do item 5, com o mesmo visual de texto */
+.contato-text a {
+    color: inherit;
+    text-decoration: none;
+}

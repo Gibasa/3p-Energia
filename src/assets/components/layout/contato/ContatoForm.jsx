@@ -1,6 +1,7 @@
 import "./ContatoForm.css";
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
+import { registrarEvento } from "../../../../analytics";
 
 function ContatoForm() {
   const form = useRef();
@@ -20,6 +21,7 @@ function ContatoForm() {
       .then(
         (result) => {
           setIsSent(true);
+          registrarEvento("envio_formulario", { formulario: "contato" });
           setIsSending(false);
           setTimeout(() => setIsSent(false), 5000);
         },

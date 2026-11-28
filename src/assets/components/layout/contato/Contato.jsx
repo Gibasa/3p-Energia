@@ -2,6 +2,7 @@ import "./Contato.css";
 import ContatoForm from "./ContatoForm";
 import ContatoHeader from "./ContatoHeader";
 import Seo from "../../Seo";
+import { CONTATO } from "../../../../nav";
 
 function Contato() {
 
@@ -20,7 +21,9 @@ function Contato() {
           <h2>E-mail</h2>
           <p>contato@3penergia.com</p>
           <h2>Telefone</h2>
-          <p>+55 (71) 3241-5211</p>
+          <p>
+            <a href={CONTATO.telefoneHref}>{CONTATO.telefone}</a>
+          </p>
         </div>
       </div>
     </div>

@@ -15,6 +15,19 @@
         location.replace(dest);
       })();
     </script>
+    <script>
+      // Google Tag Manager (item 5 do PDF). O ID vem de VITE_GTM_ID no arquivo
+      // .env; enquanto ele estiver vazio, o GTM não é carregado.
+      (function (w, d, id) {
+        if (id.indexOf("GTM-") !== 0) return;
+        w.dataLayer = w.dataLayer || [];
+        w.dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var s = d.createElement("script");
+        s.async = true;
+        s.src = "https://www.googletagmanager.com/gtm.js?id=" + id;
+        d.head.appendChild(s);
+      })(window, document, "%VITE_GTM_ID%");
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

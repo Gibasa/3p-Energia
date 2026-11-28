@@ -1,5 +1,5 @@
 // Fonte única de URLs, títulos e descriptions de cada página.
-// Usado pelo componente <Seo>, pelas rotas e pela geração do sitemap.
+// Usado pelo componente <Seo>, pelas rotas, pelo sitemap e pelos dados estruturados.
 
 export const SITE_URL = "https://www.3penergia.com.br";
 export const SITE_NAME = "3P Energia";
@@ -7,6 +7,7 @@ export const DEFAULT_OG_IMAGE = "/images/logo-3p-colorido.png";
 
 export const PAGES = {
   home: {
+    nome: "Home", // usado no BreadcrumbList
     path: "/",
     title: "3P Energia | Geração, Transmissão e Armazenamento de Energia",
     description:
@@ -14,6 +15,7 @@ export const PAGES = {
     priority: "1.0",
   },
   sobre: {
+    nome: "Sobre", // usado no BreadcrumbList
     path: "/sobre/",
     title: "Sobre a 3P Energia | Engenharia de Energia desde 2016",
     description:
@@ -21,6 +23,7 @@ export const PAGES = {
     priority: "0.8",
   },
   solucoes: {
+    nome: "Soluções", // usado no BreadcrumbList
     path: "/solucoes/",
     title: "Soluções em Energia: Solar, BESS, Subestações e Linhas | 3P Energia",
     description:
@@ -28,6 +31,7 @@ export const PAGES = {
     priority: "0.9",
   },
   portfolio: {
+    nome: "Portfólio", // usado no BreadcrumbList
     path: "/portfolio/",
     title: "Portfólio: Usinas Solares, BESS e Subestações | 3P Energia",
     description:
@@ -35,6 +39,7 @@ export const PAGES = {
     priority: "0.8",
   },
   politicaEGestao: {
+    nome: "Política e gestão", // usado no BreadcrumbList
     path: "/politica-e-gestao/",
     title: "Política de Qualidade, SSMA e ESG | 3P Energia",
     description:
@@ -42,6 +47,7 @@ export const PAGES = {
     priority: "0.5",
   },
   perguntasFrequentes: {
+    nome: "Perguntas frequentes", // usado no BreadcrumbList
     path: "/perguntas-frequentes/",
     title: "Perguntas Frequentes sobre Usinas Solares, BESS e Subestações | 3P Energia",
     description:
@@ -49,6 +55,7 @@ export const PAGES = {
     priority: "0.5",
   },
   contato: {
+    nome: "Contato", // usado no BreadcrumbList
     path: "/contato/",
     title: "Fale com a 3P Energia | Salvador (BA)",
     description:
@@ -56,6 +63,7 @@ export const PAGES = {
     priority: "0.7",
   },
   trabalheConosco: {
+    nome: "Trabalhe conosco", // usado no BreadcrumbList
     path: "/trabalhe-conosco/",
     title: "Trabalhe na 3P Energia | Vagas em Engenharia e Obras de Energia",
     description:

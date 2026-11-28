@@ -14,6 +14,7 @@ import Contato from "./assets/components/layout/contato/Contato";
 import TrabalheConosco from "./assets/components/layout/trabalheconosco/TrabalheConosco";
 import NotFound from "./assets/components/layout/NotFound";
 import { LEGACY_REDIRECTS } from "./seo";
+import { ouvirCliquesDeContato } from "./analytics";
 
 // Ao trocar de página volta ao topo; com #ancora rola até a seção.
 function ScrollManager() {
@@ -32,6 +33,9 @@ function ScrollManager() {
 }
 
 function Layout() {
+  // Conversões: cliques em telefone/WhatsApp (item 5 do PDF)
+  useEffect(() => ouvirCliquesDeContato(), []);
+
   return (
     <div className="app">
       <ScrollManager />
