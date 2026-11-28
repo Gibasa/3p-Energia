@@ -58,3 +58,9 @@ a.servicos-btn {
   display: block;
   text-decoration: none;
 }
+
+/* Com width/height no HTML (reserva de espaço antes de carregar), a altura
+   segue a proporção real da imagem, salvo quando uma classe define a altura */
+img {
+  height: auto;
+}

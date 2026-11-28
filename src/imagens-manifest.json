@@ -1,0 +1,318 @@
+{
+  "/images/logo-3p-colorido.png": {
+    "width": 1200,
+    "height": 389
+  },
+  "/images/favicon-3p.png": {
+    "width": 256,
+    "height": 256
+  },
+  "/images/quem-somos-3p.webp": {
+    "width": 1600,
+    "height": 869
+  },
+  "/images/botao-comprido.webp": {
+    "width": 1600,
+    "height": 160
+  },
+  "/images/caixa-3p.webp": {
+    "width": 1294,
+    "height": 1099
+  },
+  "/images/mapa-brasil.webp": {
+    "width": 494,
+    "height": 506
+  },
+  "/images/servicos/energia-solar.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/servicos/bess-armazenamento-de-energia.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/servicos/subestacao.webp": {
+    "width": 1200,
+    "height": 630
+  },
+  "/images/servicos/operacao-e-manutencao.webp": {
+    "width": 1200,
+    "height": 800
+  },
+  "/images/servicos/linhas-de-transmissao.webp": {
+    "width": 1200,
+    "height": 800
+  },
+  "/images/servicos/redes-de-distribuicao.webp": {
+    "width": 1200,
+    "height": 800
+  },
+  "/images/portfolio/epc/ufv-pe-ii.webp": {
+    "width": 1200,
+    "height": 674
+  },
+  "/images/portfolio/epc/ufv-caatinga-i.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-caatinga-ii.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-lem.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-campestre.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-jose-bonifacio.webp": {
+    "width": 942,
+    "height": 527
+  },
+  "/images/portfolio/epc/ufv-santa-cruz-do-sul.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-venancio-aires-i.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-venancio-aires-iii.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-alto-parana.webp": {
+    "width": 971,
+    "height": 546
+  },
+  "/images/portfolio/epc/ufv-mondai.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-guaiba.webp": {
+    "width": 1024,
+    "height": 576
+  },
+  "/images/portfolio/epc/ufv-ufrb-cruz-das-almas.webp": {
+    "width": 912,
+    "height": 513
+  },
+  "/images/portfolio/epc/ufv-juazeiro.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-horizonte.webp": {
+    "width": 960,
+    "height": 540
+  },
+  "/images/portfolio/epc/ufv-francisco-santos.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-teofilandia.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-sobradinho.webp": {
+    "width": 1200,
+    "height": 674
+  },
+  "/images/portfolio/epc/ufv-petrolina.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-jaguaribe.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-surubim.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-caracara.webp": {
+    "width": 571,
+    "height": 322
+  },
+  "/images/portfolio/epc/ufv-caatinga-vi.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-caatinga-vii.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/portfolio/epc/ufv-lem-2.webp": {
+    "width": 960,
+    "height": 540
+  },
+  "/images/portfolio/diversos/comerciais.webp": {
+    "width": 1200,
+    "height": 674
+  },
+  "/images/portfolio/diversos/residencial.webp": {
+    "width": 682,
+    "height": 383
+  },
+  "/images/portfolio/diversos/colegios-e-escolas.webp": {
+    "width": 1200,
+    "height": 674
+  },
+  "/images/portfolio/diversos/hospitais-e-clinicas.webp": {
+    "width": 682,
+    "height": 383
+  },
+  "/images/portfolio/diversos/condominios.webp": {
+    "width": 682,
+    "height": 383
+  },
+  "/images/portfolio/diversos/obras-sociais-irma-dulce.webp": {
+    "width": 682,
+    "height": 383
+  },
+  "/images/portfolio/diversos/industrial.webp": {
+    "width": 682,
+    "height": 383
+  },
+  "/images/clientes/1.webp": {
+    "width": 1600,
+    "height": 392
+  },
+  "/images/clientes/2.webp": {
+    "width": 120,
+    "height": 85
+  },
+  "/images/clientes/3.webp": {
+    "width": 322,
+    "height": 322
+  },
+  "/images/clientes/4.webp": {
+    "width": 243,
+    "height": 62
+  },
+  "/images/clientes/5.webp": {
+    "width": 848,
+    "height": 266
+  },
+  "/images/clientes/6.webp": {
+    "width": 470,
+    "height": 169
+  },
+  "/images/clientes/7.webp": {
+    "width": 312,
+    "height": 93
+  },
+  "/images/clientes/8.webp": {
+    "width": 552,
+    "height": 122
+  },
+  "/images/clientes/9.webp": {
+    "width": 592,
+    "height": 430
+  },
+  "/images/clientes/10.webp": {
+    "width": 1585,
+    "height": 319
+  },
+  "/images/clientes/11.webp": {
+    "width": 410,
+    "height": 143
+  },
+  "/images/clientes/12.webp": {
+    "width": 533,
+    "height": 127
+  },
+  "/images/clientes/13.webp": {
+    "width": 302,
+    "height": 127
+  },
+  "/images/clientes/14.webp": {
+    "width": 531,
+    "height": 471
+  },
+  "/images/clientes/15.webp": {
+    "width": 329,
+    "height": 178
+  },
+  "/images/clientes/16.webp": {
+    "width": 327,
+    "height": 178
+  },
+  "/images/clientes/17.webp": {
+    "width": 329,
+    "height": 178
+  },
+  "/images/clientes/18.webp": {
+    "width": 812,
+    "height": 300
+  },
+  "/images/clientes/19.webp": {
+    "width": 233,
+    "height": 154
+  },
+  "/images/clientes/20.webp": {
+    "width": 102,
+    "height": 39
+  },
+  "/images/clientes/21.webp": {
+    "width": 297,
+    "height": 202
+  },
+  "/images/clientes/22.webp": {
+    "width": 322,
+    "height": 221
+  },
+  "/images/clientes/23.webp": {
+    "width": 600,
+    "height": 326
+  },
+  "/images/clientes/24.webp": {
+    "width": 127,
+    "height": 62
+  },
+  "/images/clientes/25.webp": {
+    "width": 339,
+    "height": 120
+  },
+  "/images/clientes/26.webp": {
+    "width": 456,
+    "height": 282
+  },
+  "/images/clientes/27.webp": {
+    "width": 295,
+    "height": 73
+  },
+  "/images/clientes/28.webp": {
+    "width": 202,
+    "height": 54
+  },
+  "/images/clientes/29.webp": {
+    "width": 340,
+    "height": 171
+  },
+  "/images/clientes/30.webp": {
+    "width": 122,
+    "height": 22
+  },
+  "/images/clientes/31.webp": {
+    "width": 116,
+    "height": 96
+  },
+  "/images/clientes/32.webp": {
+    "width": 312,
+    "height": 104
+  },
+  "/images/clientes/33.webp": {
+    "width": 433,
+    "height": 293
+  },
+  "/images/clientes/34.webp": {
+    "width": 939,
+    "height": 242
+  },
+  "/images/clientes/35.webp": {
+    "width": 810,
+    "height": 314
+  }
+}

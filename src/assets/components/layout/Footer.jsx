@@ -21,7 +21,7 @@ function Footer() {
       <div className="footer-main">
         <div className="footer-logo">
           <img
-            src="/images/3p logo branco e laranja.png"
+            src="/images/logo-3p-branco.svg"
             alt="3P Energia"
             width="314"
             height="100"

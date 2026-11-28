@@ -36,14 +36,14 @@ function Header() {
         <Navbar.Brand className="header-logo order-lg-first" as={Link} to="/" onClick={close}>
           <img
             className="header-logo-light"
-            src="/images/3p logo branco e laranja.png"
+            src="/images/logo-3p-branco.svg"
             alt="3P Energia"
             width="314"
             height="100"
           />
           <img
             className="header-logo-color"
-            src="/images/REDESIGN 3P ENERGIA COLORIDO.png"
+            src="/images/logo-3p-colorido.svg"
             alt=""
             aria-hidden="true"
             width="314"

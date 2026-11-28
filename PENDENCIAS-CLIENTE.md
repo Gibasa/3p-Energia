@@ -1,0 +1,30 @@
+# Pendências da 3P Energia
+
+O que a 3P precisa enviar ou confirmar para concluir os ajustes do PDF "Ajustes do site 3P Energia".
+
+## Arquivos
+
+- [ ] **Vídeo do banner** (item 11): a pasta `banner-site-3p`, com os vídeos em 540p e 720p (WebM e MP4) e o pôster `banner-3p-poster.webp`.
+- [ ] **Vídeos institucionais no YouTube** (item 12 e bloco "3P em campo"): os links dos vídeos já publicados, com legendas em português e inglês.
+- [ ] **Logo em SVG original** (item 8): o site já usa SVGs vetorizados a partir do PNG, que ficam idênticos no tamanho do site. Mesmo assim, o ideal é ter o arquivo vetorial original do designer (versões branca/laranja e colorida) para substituir.
+- [ ] **Foto de rede de distribuição**: o card "Redes de distribuição" da home está com uma foto provisória (equipe em campo).
+- [ ] **Fotos dos cases novos do portfólio**: SE Areia Branca, BESS + Carport Civil Towers, BESS + Rooftop Alameda Vert, LD Irecê e UFV Aterro Bandeirantes.
+- [ ] **Nomes das empresas dos logos de clientes**: hoje os arquivos se chamam `1` a `35`, e o alt de cada logo precisa ser o nome da empresa (item 16). Também falta confirmar se a lista de logos está atualizada conforme o portfólio.
+
+## Acessos e dados
+
+- [ ] **Google Tag Manager / GA4** (item 5): o ID do container (GTM-XXXX) ou acesso para criá-lo.
+- [ ] **Google Search Console** (itens 5 e 6): acesso, para verificar o site e enviar o sitemap.
+- [ ] **WhatsApp**: o número, caso o site deva ter link de WhatsApp (o clique conta como conversão no item 5).
+- [ ] **Hospedagem Locaweb**: se o plano é Linux ou Windows (define `.htaccess` ou `web.config`) e o acesso FTP.
+- [ ] **Trabalhe conosco**: o e-mail que deve receber os currículos.
+
+## Itens [AGUARDAR] do PDF
+
+- [ ] **Números da home**: +150 MWp, 59 projetos de usinas e 370 colaboradores.
+- [ ] **Remoção dos cards Mercado Livre e Eletromobilidade da home** (já aplicada no código).
+- [ ] **Tensões das subestações**: confirmar 69 kV, 138 kV e 230 kV.
+- [ ] **Potência do FV nos cards de BESS.**
+- [ ] **UFV Jaguaribe I e II**: potência.
+- [ ] **Otima BRT (rooftop) e Hospital da Mulher (rooftop)**: ano e potência.
+- [ ] **Usinas que já estão no site** (Sobradinho, Petrolina, Surubim, Caracará, Caatinga VI e VII, LEM, Campestre, Horizonte, Francisco Santos, Venâncio Aires I e III, Guaíba e UFRB): local e ano.

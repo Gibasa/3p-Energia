@@ -3,7 +3,7 @@
 
 export const SITE_URL = "https://www.3penergia.com.br";
 export const SITE_NAME = "3P Energia";
-export const DEFAULT_OG_IMAGE = "/images/REDESIGN 3P ENERGIA COLORIDO.png";
+export const DEFAULT_OG_IMAGE = "/images/logo-3p-colorido.png";
 
 export const PAGES = {
   home: {
