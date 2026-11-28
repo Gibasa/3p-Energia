@@ -1,6 +1,7 @@
 // Conteúdo da página Soluções — textos do PDF "Ajustes do site 3P Energia".
-// Itens marcados [AGUARDAR] no PDF ficam com `aguardar: true` e não aparecem
-// até a 3P confirmar (para publicar, basta remover a marcação).
+// Itens [AGUARDAR] do PDF são controlados em src/conteudo/aguardar.js.
+
+import { confirmado } from "../../../../conteudo/aguardar";
 
 export const ABERTURA =
   "A 3P Energia atua em seis frentes, do projeto executivo ao comissionamento e à operação. Em todas, a obra é conduzida por equipe própria, com modelagem BIM, controle de custos e sistema de gestão da qualidade.";
@@ -16,7 +17,7 @@ export const SECOES = [
     topicos: [
       { texto: "Execução em EPC BOS ou EPC Full Turnkey" },
       { texto: "Sistemas On Grid, Off Grid e Zero Grid" },
-      { texto: "Mais de 150 MWp instalados", aguardar: true },
+      { texto: "Mais de 150 MWp instalados", aguardar: "mwpInstalados" },
     ],
     imagem: "/images/servicos/energia-solar.webp",
     alt: "Vista aérea de usina solar fotovoltaica em solo",
@@ -59,10 +60,11 @@ export const SECOES = [
     titulo: "Subestações",
     curto: "subestações",
     servicoFormulario: "Subestações",
-    // PDF: "...subestações em 69 kV, 138 kV e 230 kV [AGUARDAR], do projeto à energização."
-    texto: "Construção, ampliação e retrofit de subestações, do projeto à energização.",
-    textoAguardar:
-      "Construção, ampliação e retrofit de subestações em 69 kV, 138 kV e 230 kV, do projeto à energização.",
+    texto: confirmado("tensoesSubestacoes")
+      ? // Texto do PDF (com o dado [AGUARDAR])
+        "Construção, ampliação e retrofit de subestações em 69 kV, 138 kV e 230 kV, do projeto à energização."
+      : // Mesmo texto, sem as tensões, até a confirmação
+        "Construção, ampliação e retrofit de subestações, do projeto à energização.",
     topicos: [
       { texto: "Projetos, modelagem BIM, obras civis e montagem eletromecânica" },
       { texto: "Testes, comissionamento e energização" },

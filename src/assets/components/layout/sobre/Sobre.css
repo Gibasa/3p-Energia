@@ -1,0 +1,131 @@
+.sobre-body {
+  max-width: 1000px;
+}
+
+.sobre-intro {
+  max-width: 850px;
+  margin: 0 auto 4.5rem;
+}
+
+.sobre-intro p {
+  margin-bottom: 1.2rem;
+}
+
+.sobre-secao {
+  margin-bottom: 4.5rem;
+}
+
+.sobre-secao h2 {
+  color: #047060;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+/* Nossa história: linha do tempo vertical */
+.historia {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 760px;
+  position: relative;
+}
+
+.historia::before {
+  content: "";
+  position: absolute;
+  top: 0.6rem;
+  bottom: 0.6rem;
+  left: 5.5rem;
+  width: 2px;
+  background-color: #bd791a;
+}
+
+.historia li {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  align-items: baseline;
+  position: relative;
+  padding-bottom: 1.6rem;
+}
+
+.historia li::before {
+  content: "";
+  position: absolute;
+  left: calc(5.5rem - 6px);
+  top: 0.55rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: white;
+  border: 3px solid #bd791a;
+}
+
+.historia h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #047060;
+}
+
+.historia p {
+  margin: 0;
+  padding-left: 2rem;
+}
+
+/* Como trabalhamos: 4 cards (2x2) */
+.como-trabalhamos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.como-trabalhamos li {
+  background-color: white;
+  border-left: 4px solid #bd791a;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.como-trabalhamos h3 {
+  font-size: 1.2rem;
+  color: #047060;
+  margin-bottom: 0.6rem;
+}
+
+.como-trabalhamos p {
+  margin: 0;
+}
+
+@media (max-width: 599px) {
+  .sobre-secao h2 {
+    font-size: 1.6rem;
+  }
+
+  .historia::before {
+    left: 4rem;
+  }
+
+  .historia li {
+    grid-template-columns: 4rem 1fr;
+  }
+
+  .historia li::before {
+    left: calc(4rem - 6px);
+  }
+
+  .historia h3 {
+    font-size: 1.2rem;
+  }
+
+  .historia p {
+    padding-left: 1.4rem;
+  }
+
+  .como-trabalhamos {
+    grid-template-columns: 1fr;
+  }
+}

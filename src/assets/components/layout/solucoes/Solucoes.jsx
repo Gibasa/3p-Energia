@@ -3,6 +3,7 @@ import Seo from "../../Seo";
 import PageHeader from "../PageHeader";
 import { dims } from "../../../../imagens";
 import { ABERTURA, SECOES } from "./conteudo";
+import { confirmado } from "../../../../conteudo/aguardar";
 import "./Solucoes.css";
 
 // Página Soluções (PDF, parte 2): cada serviço é uma seção H2 com texto,
@@ -31,7 +32,7 @@ function Solucoes() {
               <p>{s.texto}</p>
               <ul>
                 {s.topicos
-                  .filter((t) => !t.aguardar)
+                  .filter((t) => !t.aguardar || confirmado(t.aguardar))
                   .map((t) => (
                     <li key={t.texto}>{t.texto}</li>
                   ))}

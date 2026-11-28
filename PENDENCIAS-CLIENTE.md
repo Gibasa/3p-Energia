@@ -26,9 +26,12 @@ O que a 3P precisa enviar ou confirmar para concluir os ajustes do PDF "Ajustes 
 
 ## Itens [AGUARDAR] do PDF
 
-- [ ] **Números da home**: +150 MWp, 59 projetos de usinas e 370 colaboradores.
+Enquanto não forem confirmados, ficam fora do site. O controle está centralizado em `src/conteudo/aguardar.js`: para publicar um item, basta marcá-lo como confirmado nesse arquivo, e todas as páginas que usam o dado passam a mostrá-lo.
+
+- [ ] **+150 MWp instalados em usinas fotovoltaicas**: o PDF usa esse número em três lugares: nos números da home, no texto "Quem somos" (Sobre e home) e na seção Energia solar da página Soluções. No texto "Quem somos" o PDF não marca [AGUARDAR], mas o número foi ocultado em todos os lugares, por padronização.
+- [ ] **Demais números da home**: 59 projetos de usinas e 370 colaboradores.
 - [ ] **Remoção dos cards Mercado Livre e Eletromobilidade da home** (já aplicada no código).
-- [ ] **Tensões das subestações**: confirmar 69 kV, 138 kV e 230 kV.
+- [ ] **Tensões das subestações**: confirmar 69 kV, 138 kV e 230 kV (página Soluções).
 - [ ] **Potência do FV nos cards de BESS.**
 - [ ] **UFV Jaguaribe I e II**: potência.
 - [ ] **Otima BRT (rooftop) e Hospital da Mulher (rooftop)**: ano e potência.
