@@ -26,10 +26,10 @@ function PEGContent() {
 
             <ol>
               <li>
-                Atuar em nível nacional no projeto, fornecimento de equipamentos
-                e serviços de Instalações de sistemas de geração de energia
-                fotovoltaica, sendo um diferencial como empresa prestadora de
-                serviço;
+                {/* Texto do PDF de ajustes (substitui o item sobre energia fotovoltaica) */}
+                Atuar em nível nacional no projeto, implantação, operação e
+                manutenção de sistemas de geração, transmissão, distribuição e
+                armazenamento de energia;
               </li>
               <li>
                 Buscar continuamente a participação e o envolvimento dos nossos
