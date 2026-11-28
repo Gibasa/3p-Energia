@@ -1,12 +1,26 @@
 import "./ContatoForm.css";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useLocation } from "react-router-dom";
 import emailjs from "@emailjs/browser";
 import { registrarEvento } from "../../../../analytics";
+import { SECOES } from "../solucoes/conteudo";
+
+// Opções de "Serviço de interesse" conforme o PDF (seção Contato)
+const SERVICOS = [...SECOES.map((s) => s.servicoFormulario), "Outro"];
 
 function ContatoForm() {
   const form = useRef();
   const [isSent, setIsSent] = useState(false);
   const [isSending, setIsSending] = useState(false);
+  const { search } = useLocation();
+
+  // Vindo de /solucoes/ (?servico=bess etc.), já deixa o serviço selecionado.
+  // Feito depois da hidratação, porque o HTML estático não tem o parâmetro.
+  useEffect(() => {
+    const id = new URLSearchParams(search).get("servico");
+    const secao = SECOES.find((s) => s.id === id);
+    if (secao && form.current) form.current.servico.value = secao.servicoFormulario;
+  }, [search]);
 
   const sendEmail = (e) => {
     e.preventDefault();
@@ -51,13 +65,11 @@ function ContatoForm() {
           <label htmlFor="servico">Serviço de Interesse</label>
           <select id="servico" name="servico" defaultValue="" required>
             <option value="" disabled>Selecione um serviço</option>
-            <option value="Energia Solar">Energia Solar</option>
-            <option value="BESS">BESS (Armazenamento de Energia)</option>
-            <option value="Alta Tensão">Alta Tensão</option>
-            <option value="Mercado Livre">Mercado Livre de Energia</option>
-            <option value="O&M">O&M (Operação e Manutenção)</option>
-            <option value="Eletromobilidade">Eletromobilidade</option>
-            <option value="Cooperada Coelba">Cooperada Coelba</option>
+            {SERVICOS.map((servico) => (
+              <option key={servico} value={servico}>
+                {servico}
+              </option>
+            ))}
           </select>
         </div>
         <div className="contato-form-item">

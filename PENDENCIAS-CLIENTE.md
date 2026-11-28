@@ -7,9 +7,14 @@ O que a 3P precisa enviar ou confirmar para concluir os ajustes do PDF "Ajustes 
 - [ ] **Vídeo do banner** (item 11): a pasta `banner-site-3p`, com os vídeos em 540p e 720p (WebM e MP4) e o pôster `banner-3p-poster.webp`.
 - [ ] **Vídeos institucionais no YouTube** (item 12 e bloco "3P em campo"): os links dos vídeos já publicados, com legendas em português e inglês.
 - [ ] **Logo em SVG original** (item 8): o site já usa SVGs vetorizados a partir do PNG, que ficam idênticos no tamanho do site. Mesmo assim, o ideal é ter o arquivo vetorial original do designer (versões branca/laranja e colorida) para substituir.
-- [ ] **Foto de rede de distribuição**: o card "Redes de distribuição" da home está com uma foto provisória (equipe em campo).
+- [ ] **Foto de rede de distribuição**: o card "Redes de distribuição" da home e a seção da página Soluções estão com uma foto provisória (equipe em campo).
+- [ ] **Foto melhor para BESS**: a atual é muito larga, com o gabinete à esquerda e a placa "BESS" à direita. Na página Soluções, o corte só consegue mostrar um dos dois; hoje mostra a placa. O ideal é uma foto com o sistema BESS mais centralizado ou mais vertical.
 - [ ] **Fotos dos cases novos do portfólio**: SE Areia Branca, BESS + Carport Civil Towers, BESS + Rooftop Alameda Vert, LD Irecê e UFV Aterro Bandeirantes.
 - [ ] **Nomes das empresas dos logos de clientes**: hoje os arquivos se chamam `1` a `35`, e o alt de cada logo precisa ser o nome da empresa (item 16). Também falta confirmar se a lista de logos está atualizada conforme o portfólio.
+
+## Revisão da designer
+
+- [ ] **Página Soluções**: aprovada provisoriamente. Falta o parecer da designer sobre o layout: foto e texto lado a lado alternando o lado, fotos com a altura do texto a partir de 1200 px e o texto dos botões "Fale com a 3P sobre…".
 
 ## Acessos e dados
 

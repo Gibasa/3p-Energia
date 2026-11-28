@@ -1,0 +1,109 @@
+.solucoes-body {
+  max-width: 1200px;
+}
+
+.solucoes-abertura {
+  max-width: 850px;
+  margin: 0 auto 4rem;
+  text-align: center;
+}
+
+/* Cada serviço: foto + texto lado a lado, alternando o lado */
+.solucao {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* foto e texto com a mesma altura */
+  align-items: stretch;
+  gap: 3rem;
+  margin-bottom: 5rem;
+  /* o cabeçalho é fixo: a âncora (#bess etc.) não pode ficar escondida atrás dele */
+  scroll-margin-top: 140px;
+}
+
+.solucao:nth-of-type(even) .solucao-foto {
+  order: 2;
+}
+
+/* A proporção 3:2 é o tamanho mínimo; se o texto for mais alto, a foto
+   estica até a altura dele (com corte, sem distorcer). */
+.solucao-foto {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.solucao-texto h2 {
+  color: #047060;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.solucao-texto ul {
+  padding-left: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.solucao-texto li {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 0.3rem;
+}
+
+.solucao-texto li::marker {
+  color: #bd791a;
+}
+
+a.solucao-btn {
+  display: inline-block;
+  background-color: #047060;
+  color: white;
+  font-weight: 600;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+a.solucao-btn:hover {
+  background-color: #5de280;
+}
+
+.solucoes-fim {
+  text-align: center;
+}
+
+/* Telas médias: a coluna de texto fica estreita e alta; esticar a foto a
+   deixaria quase "em pé". Aqui ela mantém 3:2, centralizada ao lado do texto. */
+@media (min-width: 900px) and (max-width: 1199px) {
+  .solucao {
+    align-items: center;
+  }
+
+  .solucao-foto {
+    height: auto;
+  }
+}
+
+@media (max-width: 899px) {
+  .solucao {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3.5rem;
+    scroll-margin-top: 100px;
+  }
+
+  .solucao:nth-of-type(even) .solucao-foto {
+    order: 0;
+  }
+
+  .solucao-foto {
+    height: auto;
+  }
+
+  .solucao-texto h2 {
+    font-size: 1.6rem;
+  }
+}
