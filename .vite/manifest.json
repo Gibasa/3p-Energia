@@ -1,6 +1,6 @@
 {
-  "_client-lad-RpGX.js": {
-    "file": "assets/client-lad-RpGX.js",
+  "_client-9IcIPrUY.js": {
+    "file": "assets/client-9IcIPrUY.js",
     "name": "client",
     "isDynamicEntry": true,
     "imports": [
@@ -8,16 +8,16 @@
     ]
   },
   "index.html": {
-    "file": "assets/app-C_TcaN0w.js",
+    "file": "assets/app-VG38yKRI.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_client-lad-RpGX.js",
-      "_client-lad-RpGX.js"
+      "_client-9IcIPrUY.js",
+      "_client-9IcIPrUY.js"
     ],
     "css": [
-      "assets/app-DQ9pIwtD.css"
+      "assets/app-PcwpEIQk.css"
     ]
   }
 }
