@@ -10,6 +10,14 @@
   max-width: 1200px;
 }
 
+/* Desktop: margem lateral menor para os 4 cards por fileira não ficarem estreitos */
+@media (min-width: 1200px) {
+  .portfolio-body {
+    padding-left: 4vw;
+    padding-right: 4vw;
+  }
+}
+
 .portfolio-abertura {
   max-width: 850px;
   margin: 0 auto 4rem;
@@ -26,7 +34,8 @@
 /* Cases em destaque: foto + ficha */
 .cases {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  /* 8 cases: 4 por fileira no desktop (2 fileiras completas) */
+  grid-template-columns: repeat(4, 1fr);
   gap: 1.75rem;
 }
 
@@ -138,7 +147,7 @@ button.outros-btn:hover {
   color: #047060;
 }
 
-@media (max-width: 991px) {
+@media (max-width: 1199px) {
   .cases {
     grid-template-columns: repeat(2, 1fr);
   }
