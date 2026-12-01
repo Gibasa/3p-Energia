@@ -34,6 +34,8 @@
 
   .PEG-header h1 {
     font-size: 2rem;
+    /* linha laranja mais perto do texto no celular */
+    text-underline-offset: 8px;
   }
 
   .PEG-line {
