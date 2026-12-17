@@ -1,6 +1,6 @@
 {
-  "_client-9Bp84v1H.js": {
-    "file": "assets/client-9Bp84v1H.js",
+  "_client-DxUFkJYP.js": {
+    "file": "assets/client-DxUFkJYP.js",
     "name": "client",
     "isDynamicEntry": true,
     "imports": [
@@ -8,16 +8,16 @@
     ]
   },
   "index.html": {
-    "file": "assets/app-C_kJYHVz.js",
+    "file": "assets/app-BW3UJM5I.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_client-9Bp84v1H.js",
-      "_client-9Bp84v1H.js"
+      "_client-DxUFkJYP.js",
+      "_client-DxUFkJYP.js"
     ],
     "css": [
-      "assets/app-DYvCCvFL.css"
+      "assets/app-siyevkyv.css"
     ]
   }
 }
