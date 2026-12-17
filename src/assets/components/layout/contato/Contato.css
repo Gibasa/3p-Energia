@@ -60,21 +60,24 @@
   display: none;
 }
 
+/* Círculo com + / – desenhado em CSS (duas barras), sempre no centro exato */
 .faq-item summary::before {
-  content: "+";
+  content: "";
   flex: 0 0 auto;
   width: 1.5rem;
   height: 1.5rem;
+  margin-top: 0.05rem;
   border-radius: 50%;
-  background-color: #bd791a;
-  color: white;
-  font-weight: 700;
-  line-height: 1.5rem;
-  text-align: center;
+  background:
+    linear-gradient(white, white) center / 0.7rem 2px no-repeat,
+    linear-gradient(white, white) center / 2px 0.7rem no-repeat,
+    #bd791a;
 }
 
 .faq-item[open] summary::before {
-  content: "–";
+  background:
+    linear-gradient(white, white) center / 0.7rem 2px no-repeat,
+    #bd791a;
 }
 
 .faq-item summary h3 {
