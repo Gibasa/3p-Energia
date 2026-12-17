@@ -60,24 +60,18 @@
   display: none;
 }
 
-/* Círculo com + / – desenhado em CSS (duas barras), sempre no centro exato */
+/* Círculo com + / – em SVG: traço simétrico e nítido em qualquer zoom de tela */
 .faq-item summary::before {
   content: "";
   flex: 0 0 auto;
-  width: 1.5rem;
-  height: 1.5rem;
-  margin-top: 0.05rem;
-  border-radius: 50%;
-  background:
-    linear-gradient(white, white) center / 0.7rem 2px no-repeat,
-    linear-gradient(white, white) center / 2px 0.7rem no-repeat,
-    #bd791a;
+  width: 24px;
+  height: 24px;
+  margin-top: 1px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23bd791a'/%3E%3Cpath d='M12 6.5v11M6.5 12h11' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .faq-item[open] summary::before {
-  background:
-    linear-gradient(white, white) center / 0.7rem 2px no-repeat,
-    #bd791a;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23bd791a'/%3E%3Cpath d='M6.5 12h11' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E");
 }
 
 .faq-item summary h3 {
