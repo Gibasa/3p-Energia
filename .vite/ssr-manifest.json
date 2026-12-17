@@ -9,10 +9,10 @@
   "\u0000C:/Users/gibas/Desktop/3p-Energia/node_modules/prop-types/index.js?commonjs-module": [],
   "\u0000C:/Users/gibas/Desktop/3p-Energia/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000C:/Users/gibas/Desktop/3p-Energia/node_modules/react-dom/client.js?commonjs-es-import": [
-    "/3p-Energia/assets/client-Br3l2jBs.js"
+    "/3p-Energia/assets/client-C6lPHsFR.js"
   ],
   "\u0000C:/Users/gibas/Desktop/3p-Energia/node_modules/react-dom/client.js?commonjs-exports": [
-    "/3p-Energia/assets/client-Br3l2jBs.js"
+    "/3p-Energia/assets/client-C6lPHsFR.js"
   ],
   "\u0000C:/Users/gibas/Desktop/3p-Energia/node_modules/react-dom/index.js?commonjs-es-import": [],
   "\u0000C:/Users/gibas/Desktop/3p-Energia/node_modules/react-dom/index.js?commonjs-module": [],
@@ -140,7 +140,7 @@
   "node_modules/react-bootstrap/esm/triggerBrowserReflow.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/3p-Energia/assets/client-Br3l2jBs.js"
+    "/3p-Energia/assets/client-C6lPHsFR.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -189,6 +189,7 @@
   "src/assets/components/layout/home/Clientes.jsx": [],
   "src/assets/components/layout/home/Home.css": [],
   "src/assets/components/layout/home/Home.jsx": [],
+  "src/assets/components/layout/home/IconesEnergia.jsx": [],
   "src/assets/components/layout/home/Numeros.css": [],
   "src/assets/components/layout/home/Numeros.jsx": [],
   "src/assets/components/layout/home/ProjetosDestaque.css": [],
