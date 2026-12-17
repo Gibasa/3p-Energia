@@ -14,14 +14,18 @@ function Banner() {
         <h1>
           Geração, transmissão, distribuição <br />e armazenamento de energia
         </h1>
-        {/* Subtítulo e botão: textos do PDF de ajustes */}
+        {/* Subtítulo e botões: docx R10 */}
         <p className="banner-subtitulo">
-          Engenharia, implantação e operação de ativos de energia para empresas,
-          investidores e concessionárias.
+          Projetos e obras de energia para empresas, investidores e concessionárias em todo o Brasil.
         </p>
-        <Link to="/contato/" className="btn-sm home-btn">
-          <p>Solicite um diagnóstico técnico</p>
-        </Link>
+        <div className="banner-botoes">
+          <Link to="/solucoes/" className="banner-btn banner-btn-claro">
+            Conheça as nossas soluções
+          </Link>
+          <Link to="/contato/" className="banner-btn">
+            Solicite uma proposta
+          </Link>
+        </div>
       </div>
     </div>
   );

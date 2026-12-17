@@ -49,3 +49,22 @@
   outline: 3px solid #bd791a;
   outline-offset: -3px;
 }
+
+/* Rótulo visível do botão de play (docx R10) */
+.yt-lite-rotulo {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.65rem 1rem;
+  background: rgba(4, 112, 96, 0.9);
+  color: white !important;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.yt-lite-btn:hover .yt-lite-rotulo,
+.yt-lite-btn:focus-visible .yt-lite-rotulo {
+  background: #bd791a;
+}

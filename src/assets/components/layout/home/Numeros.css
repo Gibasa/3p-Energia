@@ -1,0 +1,156 @@
+.numeros {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4.25vw 6vw;
+}
+
+.numeros-texto h2 {
+  font-size: 2.2rem;
+  color: #047060;
+  margin-bottom: 1rem;
+}
+
+.numeros-texto > p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.contadores {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem 2rem;
+}
+
+.contadores li {
+  display: flex;
+  flex-direction: column;
+  border-left: 4px solid #bd791a;
+  padding-left: 1rem;
+}
+
+.contador-mais {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #bd791a;
+}
+
+.contador-valor {
+  font-family: "Montserrat", sans-serif;
+  color: #047060;
+  line-height: 1.1;
+}
+
+.contador-numero {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.contador-unidade {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.contador-legenda {
+  font-size: 0.95rem;
+  color: #616160;
+  margin-top: 0.25rem;
+}
+
+/* Valor final para leitores de tela (o número animado fica oculto para eles) */
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Mapa de presença */
+.numeros-mapa {
+  margin: 0;
+  text-align: center;
+}
+
+.mapa-area {
+  position: relative;
+  display: inline-block;
+  max-width: 460px;
+  width: 100%;
+}
+
+.mapa-area img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.mapa-sede {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+}
+
+.mapa-sede-ponto {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background-color: #bd791a;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px #bd791a;
+}
+
+.mapa-sede-nome {
+  position: absolute;
+  right: 100%;
+  margin-right: 6px;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #bd791a;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+.numeros-mapa figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #047060;
+}
+
+/* Celular: mapa abaixo dos indicadores (docx R10) */
+@media (max-width: 899px) {
+  .numeros {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    padding: 50px 24px;
+  }
+
+  .numeros-texto h2 {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 599px) {
+  .contadores {
+    grid-template-columns: 1fr;
+  }
+
+  .contador-numero {
+    font-size: 2.5rem;
+  }
+}

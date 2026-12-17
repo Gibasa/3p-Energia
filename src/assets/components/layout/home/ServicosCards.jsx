@@ -1,49 +1,80 @@
 import { dims, url } from "../../../../imagens";
+import { confirmado } from "../../../../conteudo/aguardar";
 import "./ServicosCards.css";
 import { Link } from "react-router-dom";
 
-// Cards curtos (H3 + uma linha) com link para a seção na página Soluções,
-// conforme o PDF de ajustes. O texto completo de cada serviço fica em /solucoes/.
+// Seis cards de soluções da Home (docx R10). O próprio título é o link para a
+// seção correspondente em /solucoes/. O visual definitivo depende dos quadros
+// das páginas 6 e 7 do portfólio R14 (pendente).
 const servicos = [
   {
     id: "energia-solar",
-    titulo: "Energia solar",
-    linha: "Usinas fotovoltaicas em solo, telhado e carport, em EPC BOS ou Full Turnkey.",
+    titulo: "Energia Solar",
+    itens: [
+      "Projetos fotovoltaicos nos modelos Rooftop, Solo e Carport.",
+      "Execução em formato EPC completo: BOS ou Full Turnkey.",
+      "Geração On Grid, Off Grid e Zero Grid.",
+    ],
     imagem: "/images/servicos/energia-solar.webp",
     alt: "Vista aérea de usina solar fotovoltaica em solo",
   },
   {
     id: "om",
-    titulo: "Operação e manutenção (O&M)",
-    linha: "Monitoramento remoto, manutenção e relatórios de performance de usinas solares.",
+    titulo: "O&M",
+    subtitulo: "Operação e Manutenção",
+    itens: [
+      "Centro de operação com monitoramento remoto das UFVs.",
+      "Manutenção preventiva e corretiva.",
+      "Relatórios técnicos, indicadores e performance.",
+    ],
     imagem: "/images/servicos/operacao-e-manutencao.webp",
     alt: "Técnicos com equipamento de segurança inspecionando módulos solares",
   },
   {
     id: "bess",
-    titulo: "BESS: armazenamento de energia",
-    linha: "Baterias para reduzir o custo na ponta, ampliar capacidade e garantir backup.",
+    titulo: "BESS",
+    subtitulo: "Armazenamento de Energia",
+    itens: [
+      "Otimização do consumo energético.",
+      "Expansão da capacidade de energia.",
+      "Backup de energia.",
+      "Gestão de custo por período tarifário.",
+    ],
     imagem: "/images/servicos/bess-armazenamento-de-energia.webp",
     alt: "Gabinete de baterias BESS instalado pela 3P Energia",
   },
   {
     id: "subestacoes",
-    titulo: "Subestações",
-    linha: "Construção, ampliação e retrofit, do projeto à energização.",
+    titulo: "Subestação de Energia",
+    itens: [
+      confirmado("tensoesSubestacoes")
+        ? "Construção, ampliação e retrofit em 69 kV, 138 kV e 230 kV."
+        : "Construção, ampliação e retrofit.", // tensões aguardando confirmação técnica
+      "Projetos, obras civis e montagem eletromecânica.",
+      "Testes, comissionamento e energização.",
+    ],
     imagem: "/images/servicos/subestacao.webp",
     alt: "Subestação de alta tensão com torres e linhas de transmissão",
   },
   {
     id: "linhas-de-transmissao",
-    titulo: "Linhas de transmissão",
-    linha: "Linhas aéreas e subterrâneas, da fundação à energização.",
+    titulo: "Linha de Transmissão",
+    itens: [
+      "Engenharia e implantação de linhas de transmissão aéreas e subterrâneas.",
+      "Montagem eletromecânica de torres, cabos e equipamentos.",
+      "Testes, comissionamento e energização.",
+    ],
     imagem: "/images/servicos/linhas-de-transmissao.webp",
     alt: "Torres de linha de transmissão ao pôr do sol",
   },
   {
     id: "redes-de-distribuicao",
-    titulo: "Redes de distribuição",
-    linha: "Redes aéreas e subterrâneas e obras como cooperada Coelba.",
+    titulo: "Rede de Distribuição",
+    itens: [
+      "Projeto e implantação de redes de distribuição aéreas e subterrâneas.",
+      "Montagem de estruturas, cabos e equipamentos.",
+      "Comissionamento e integração com concessionárias.",
+    ],
     // Foto provisória: trocar por uma foto de rede de distribuição
     imagem: "/images/servicos/redes-de-distribuicao.webp",
     alt: "Equipe de engenharia da 3P Energia reunida em campo",
@@ -53,20 +84,20 @@ const servicos = [
 function ServicosCards() {
   return (
     <div className="servicos-cards">
-      {servicos.map((servico) => (
-        <article className="card" key={servico.id}>
-          {/* O card inteiro é o link para a seção do serviço */}
-          <Link to={`/solucoes/#${servico.id}`} className="card-link">
-            <div className="card-image">
-              <img src={url(servico.imagem)} alt={servico.alt} {...dims(servico.imagem)} loading="lazy" />
-              <div className="card-title">
-                <h3>{servico.titulo}</h3>
-              </div>
-            </div>
-            <div className="card-content">
-              <p>{servico.linha}</p>
-            </div>
-          </Link>
+      {servicos.map((s) => (
+        <article className="servico-card" key={s.id}>
+          <img src={url(s.imagem)} alt={s.alt} {...dims(s.imagem)} loading="lazy" />
+          <div className="servico-card-corpo">
+            <h3>
+              <Link to={`/solucoes/#${s.id}`}>{s.titulo}</Link>
+            </h3>
+            {s.subtitulo && <p className="servico-card-subtitulo">{s.subtitulo}</p>}
+            <ul>
+              {s.itens.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
         </article>
       ))}
     </div>

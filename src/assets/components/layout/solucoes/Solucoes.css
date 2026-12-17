@@ -107,3 +107,12 @@ a.solucao-btn:hover {
     font-size: 1.6rem;
   }
 }
+
+/* Link dentro de um tópico ("BOS ou Full Turnkey" -> perguntas frequentes) */
+.solucao-texto li a {
+  color: #047060;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #bd791a;
+  text-underline-offset: 3px;
+}

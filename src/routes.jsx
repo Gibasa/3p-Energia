@@ -9,9 +9,7 @@ import Sobre from "./assets/components/layout/sobre/Sobre";
 import Solucoes from "./assets/components/layout/solucoes/Solucoes";
 import Portfolio from "./assets/components/layout/portfolio/Portfolio";
 import PoliticaEGestao from "./assets/components/layout/politicaegestao/PoliticaEGestao";
-import Faq from "./assets/components/layout/faq/Faq";
 import Contato from "./assets/components/layout/contato/Contato";
-import TrabalheConosco from "./assets/components/layout/trabalheconosco/TrabalheConosco";
 import NotFound from "./assets/components/layout/NotFound";
 import { LEGACY_REDIRECTS } from "./seo";
 import { ouvirCliquesDeContato } from "./analytics";
@@ -58,10 +56,9 @@ export const routes = [
       { path: "solucoes", element: <Solucoes /> },
       { path: "portfolio", element: <Portfolio /> },
       { path: "politica-e-gestao", element: <PoliticaEGestao /> },
-      { path: "perguntas-frequentes", element: <Faq /> },
       { path: "contato", element: <Contato /> },
-      { path: "trabalhe-conosco", element: <TrabalheConosco /> },
-      // URLs antigas: só redirecionam no navegador (o .htaccess faz o 301 no servidor).
+      // URLs antigas (inclusive /perguntas-frequentes/ e /trabalhe-conosco/, que viraram
+      // seções do Contato): redirecionam no navegador; o .htaccess faz o 301 no servidor.
       ...Object.entries(LEGACY_REDIRECTS).map(([from, to]) => ({
         path: from.slice(1),
         element: <Navigate to={to} replace />,

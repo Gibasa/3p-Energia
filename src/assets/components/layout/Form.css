@@ -154,3 +154,28 @@
     margin: 80px 10px 10px 10px;
   }
 }
+/* docx R10: botão com texto maior, introdução e mensagem de status */
+.form {
+  scroll-margin-top: 110px;
+}
+
+.form .form-btn {
+  width: auto;
+  padding: 0.6rem 1.75rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.form-intro {
+  text-align: center;
+  color: white !important;
+  margin: 0 0 0.5rem;
+}
+
+.form-status {
+  min-height: 1.5rem;
+  margin: 0.75rem 0 0;
+  text-align: center;
+  font-weight: 700;
+  color: white !important;
+}

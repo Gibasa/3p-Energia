@@ -1,0 +1,92 @@
+.peg-body {
+  max-width: 1000px;
+}
+
+.peg-intro {
+  max-width: 850px;
+  margin: 0 auto 3.5rem;
+  text-align: center;
+}
+
+.peg-secao {
+  margin-bottom: 3.5rem;
+}
+
+.peg-secao h2 {
+  color: #047060;
+  font-size: 1.8rem;
+  margin-bottom: 1.25rem;
+}
+
+.peg-secao > p {
+  margin-bottom: 1.1rem;
+}
+
+.peg-programa {
+  list-style: none;
+  padding: 0;
+  margin: 1.75rem 0 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.peg-programa li {
+  background-color: white;
+  border-left: 4px solid #bd791a;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.peg-programa h3 {
+  font-size: 1.15rem;
+  color: #047060;
+  margin-bottom: 0.6rem;
+}
+
+.peg-programa p {
+  margin: 0;
+  font-size: 1rem !important;
+}
+
+.peg-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+a.peg-btn {
+  display: inline-block;
+  background-color: #047060;
+  color: white;
+  font-weight: 600;
+  padding: 0.8rem 1.75rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+a.peg-btn:hover {
+  background-color: #5de280;
+}
+
+a.peg-btn-claro {
+  background-color: white;
+  color: #047060;
+  border: 2px solid #047060;
+}
+
+a.peg-btn-claro:hover {
+  background-color: #f0f0f0;
+}
+
+@media (max-width: 599px) {
+  .peg-secao h2 {
+    font-size: 1.5rem;
+  }
+
+  .peg-programa {
+    grid-template-columns: 1fr;
+  }
+}

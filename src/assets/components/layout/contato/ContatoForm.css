@@ -117,3 +117,22 @@
     padding-top: 1vh;
   }
 }
+/* docx R10: botão com o texto completo, ajuda do campo e mensagem de status */
+.contato .contato-btn {
+  width: auto;
+  padding: 0.65rem 1.75rem;
+  font-weight: 600;
+}
+
+.contato-ajuda {
+  color: #616160;
+  font-weight: 400;
+  font-size: 0.85rem;
+}
+
+.contato-status {
+  min-height: 1.5rem;
+  margin: 0.75rem 0 0;
+  font-weight: 700;
+  color: #047060 !important;
+}

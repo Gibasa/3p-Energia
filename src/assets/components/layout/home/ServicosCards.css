@@ -1,199 +1,81 @@
+/* Seis cards em duas fileiras de três no desktop; uma coluna no celular (docx R10) */
 .servicos-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 6vw 2.5rem;
+}
+
+.servico-card {
   display: flex;
-  justify-content: center;
-  align-items: stretch;
-  flex-wrap: wrap;
-  width: 100%;
-  padding: 0 60px 30px;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
 }
 
-.card-image {
-  position: relative;
-}
-
-.card-image::before {
-  content: "";
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.5);
-}
-
-.card-image img {
+.servico-card img {
   width: 100%;
   height: 185px;
   object-fit: cover;
 }
 
-.card {
-  position: relative;
-  overflow: hidden;
-  transition: transform 0.3s ease-in-out;
-  grid-row: span 1;
-  margin: 10px;
-  width: 30%;
-  /* Desktop: 3 cards por linha */
-  border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  align-self: stretch;
-  display: flex;
-  flex-direction: column;
+.servico-card-corpo {
+  padding: 1.25rem 1.5rem 1.5rem;
 }
 
-.card-title {
-  position: absolute;
-  top: 70%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  text-align: center;
-  color: #fff;
-  transition: opacity 0.3s ease-in-out;
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.servico-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.2rem;
 }
 
-.card-title h3 {
-  font-size: 1.2rem;
-  color: white;
-  background-color: #047060;
-  padding: 10px 16px;
-  border-radius: 8px;
+/* O título é o link para a seção em /solucoes/ */
+.servico-card h3 a {
+  color: #047060;
+  text-decoration: underline;
+  text-decoration-color: #bd791a;
+  text-underline-offset: 5px;
 }
 
-.card-content {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  flex: 1;
-  background-color: white;
-  padding: 1rem 0.5rem 1.2rem;
+.servico-card h3 a:hover {
+  color: #bd791a;
 }
 
-.card-content p {
-  padding: 0;
-  font-size: 1rem;
-  color: #616160;
-  padding: 10px;
-  text-align: center;
-  font-weight: 400;
-}
-
-.card-content ul {
-  padding: 10px 20px 10px 40px;
-  margin: 0;
-  text-align: left;
-}
-
-.card-content li {
+.servico-card-subtitulo {
+  margin: 0 0 0.5rem;
   font-size: 0.95rem;
-  color: #616160;
-  font-weight: 400;
-  margin-bottom: 2px;
-  line-height: 1.2;
+  font-weight: 600;
+  color: #bd791a;
 }
 
-.flex-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
+.servico-card ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
 }
 
-@media (max-width: 424px) {
+.servico-card li {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: 0.3rem;
+}
+
+.servico-card li::marker {
+  color: #bd791a;
+}
+
+@media (max-width: 991px) {
   .servicos-cards {
-    padding: 0;
-  }
-
-  .card-content p,
-  .card-content li {
-    font-size: 0.8rem;
-  }
-
-  .card {
-    width: 90%;
-    /* Mobile: 1 card por linha */
-  }
-
-  .card-title {
-    top: 55%;
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (min-width: 425px) and (max-width: 599px) {
+@media (max-width: 599px) {
   .servicos-cards {
-    padding: 0;
+    grid-template-columns: 1fr;
+    padding: 0 24px 2rem;
   }
-
-  .card-title {
-    top: 55%;
-  }
-
-  .card-content p,
-  .card-content li {
-    font-size: 0.8rem;
-  }
-
-  .card {
-    width: 90%;
-    /* Mobile Landscape: 1 card por linha */
-  }
-}
-
-@media (min-width: 600px) and (max-width: 899px) {
-  .servicos-cards {
-    padding: 0;
-  }
-
-  .card-content p,
-  .card-content li {
-    font-size: 0.8rem;
-  }
-
-  .card {
-    width: 45%;
-    /* Tablet: 2 cards por linha */
-  }
-}
-
-@media (min-width: 900px) and (max-width: 1200px) {
-  .servicos-cards {
-    padding: 0;
-  }
-
-  .card-content p,
-  .card-content li {
-    font-size: 0.8rem;
-  }
-
-  .card {
-    width: 30%;
-    /* Smaller Desktop: 3 cards por linha */
-  }
-}
-
-/* O card inteiro é um link */
-.card-link {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-  text-decoration: none;
-  color: inherit;
-}
-
-.card-link:focus-visible {
-  outline: none;
-}
-
-.card:hover,
-.card:focus-within {
-  transform: translateY(-4px);
-}
-
-.card:focus-within {
-  outline: 3px solid #bd791a;
-  outline-offset: 2px;
-}
-
-.card-content p {
-  margin: 0;
 }

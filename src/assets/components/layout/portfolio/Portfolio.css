@@ -185,3 +185,124 @@ button.outros-btn:hover {
     font-weight: 600;
   }
 }
+
+/* ===== docx R10 ===== */
+.portfolio-abertura {
+  margin-bottom: 1.75rem;
+}
+
+.portfolio-acao {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+a.portfolio-btn {
+  display: inline-block;
+  background-color: #047060;
+  color: white;
+  font-weight: 600;
+  padding: 0.8rem 1.75rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+a.portfolio-btn:hover {
+  background-color: #5de280;
+}
+
+/* Projetos por segmento */
+.segmento {
+  margin-bottom: 3rem;
+}
+
+.segmento-titulo {
+  font-size: 1.4rem;
+  color: #bd791a;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #e3e3e3;
+}
+
+/* Segmentos com 2 fichas: mesma largura dos cards de 4 por fileira, centralizados */
+.cases-poucos {
+  grid-template-columns: repeat(2, calc((100% - 3 * 1.75rem) / 4));
+  justify-content: center;
+}
+
+.case {
+  scroll-margin-top: 130px; /* links diretos (/portfolio/#ufv-juazeiro) abaixo do menu fixo */
+}
+
+.case-ficha h4 {
+  font-size: 1.2rem;
+  color: #047060;
+  margin-bottom: 0.5rem;
+}
+
+.case-ficha p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Usinas solares pelo Brasil */
+.usinas {
+  margin: 1rem 0 4rem;
+  text-align: center;
+}
+
+.usinas-intro {
+  max-width: 750px;
+  margin: -1.25rem auto 1.75rem;
+}
+
+.usina-obs {
+  display: block;
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: #616160;
+}
+
+/* Obras da 3P em vídeo */
+.videos-obras {
+  margin-bottom: 2rem;
+}
+
+.videos-lista {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.video-obra h3 {
+  font-size: 1.3rem;
+  color: #047060;
+  margin-bottom: 0.3rem;
+}
+
+.video-obra p {
+  font-size: 0.95rem;
+  margin-bottom: 0.9rem;
+}
+
+@media (max-width: 1199px) {
+  .cases-poucos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 599px) {
+  .cases-poucos {
+    grid-template-columns: 1fr;
+  }
+
+  /* campos sem dado: não mostrar o rótulo vazio no celular */
+  .outros-tabela td:empty {
+    display: none;
+  }
+
+  .videos-lista {
+    grid-template-columns: 1fr;
+  }
+}

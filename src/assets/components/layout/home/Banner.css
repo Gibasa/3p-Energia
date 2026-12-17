@@ -19,6 +19,7 @@
 
 .banner h1 {
   font-size: 2.5rem;
+  text-transform: uppercase; /* docx R10 */
   font-weight: 600;
   color: white;
   margin: 20px 0 12px 0;
@@ -142,5 +143,49 @@
 
   .banner h1 {
     font-size: 2.2rem;
+  }
+}
+/* Dois botões do banner (docx R10), dentro da caixa */
+.banner-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 18px;
+}
+
+a.banner-btn {
+  display: inline-block;
+  background-color: #047060;
+  color: white;
+  font-weight: 600;
+  padding: 0.6rem 1.4rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a.banner-btn:hover {
+  background-color: #5de280;
+}
+
+a.banner-btn-claro {
+  background-color: white;
+  color: #047060;
+}
+
+a.banner-btn-claro:hover {
+  background-color: #f0f0f0;
+  color: #047060;
+}
+
+.banner-subtitulo {
+  margin-bottom: 20px;
+}
+
+@media (max-width: 599px) {
+  a.banner-btn {
+    font-size: 0.9rem;
+    padding: 0.55rem 1rem;
   }
 }

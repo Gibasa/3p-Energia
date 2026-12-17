@@ -64,3 +64,8 @@ a.servicos-btn {
 img {
   height: auto;
 }
+
+/* Títulos em caixa alta no docx R10 (só no visual) */
+.caixa-alta {
+  text-transform: uppercase;
+}

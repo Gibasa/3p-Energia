@@ -3,17 +3,29 @@ import Seo from "../../Seo";
 import PageHeader from "../PageHeader";
 import { dims, url } from "../../../../imagens";
 import { ABERTURA, SECOES } from "./conteudo";
-import { confirmado } from "../../../../conteudo/aguardar";
 import "./Solucoes.css";
 
-// Página Soluções (PDF, parte 2): cada serviço é uma seção H2 com texto,
-// tópicos, foto com alt e id para o menu, e um botão para o contato com o
-// serviço já selecionado no formulário.
+// Tópico com um trecho opcional transformado em link
+function Topico({ texto, link }) {
+  if (!link) return <li>{texto}</li>;
+  const [antes, depois] = texto.split(link.trecho);
+  return (
+    <li>
+      {antes}
+      <Link to={link.to}>{link.trecho}</Link>
+      {depois}
+    </li>
+  );
+}
+
+// Página Soluções (docx R10): cada serviço é uma seção H2 com texto, tópicos,
+// foto com alt e id para o menu, e um botão para o Contato com o serviço já
+// selecionado no formulário.
 function Solucoes() {
   return (
     <div className="solucoes">
       <Seo page="solucoes" />
-      <PageHeader>Soluções em geração, transmissão, distribuição e armazenamento de energia</PageHeader>
+      <PageHeader>Solução completa em energia</PageHeader>
       <div className="page-body solucoes-body">
         <p className="solucoes-abertura">{ABERTURA}</p>
 
@@ -29,16 +41,16 @@ function Solucoes() {
             />
             <div className="solucao-texto">
               <h2>{s.titulo}</h2>
-              <p>{s.texto}</p>
+              {s.paragrafos.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
               <ul>
-                {s.topicos
-                  .filter((t) => !t.aguardar || confirmado(t.aguardar))
-                  .map((t) => (
-                    <li key={t.texto}>{t.texto}</li>
-                  ))}
+                {s.topicos.map((t) => (
+                  <Topico key={t.texto} {...t} />
+                ))}
               </ul>
               <Link to={`/contato/?servico=${s.id}`} className="solucao-btn">
-                Fale com a 3P sobre {s.curto}
+                {s.botao}
               </Link>
             </div>
           </section>
@@ -46,7 +58,7 @@ function Solucoes() {
 
         <div className="solucoes-fim">
           <Link to="/portfolio/" className="solucao-btn">
-            Ver projetos executados
+            Conheça os projetos executados
           </Link>
         </div>
       </div>

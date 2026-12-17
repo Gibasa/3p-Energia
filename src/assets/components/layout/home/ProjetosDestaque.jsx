@@ -2,26 +2,32 @@ import { Link } from "react-router-dom";
 import { dims, url } from "../../../../imagens";
 import "./ProjetosDestaque.css";
 
-// Projetos em destaque (PDF): substituem os cards UFV PE II e Sistema BESS CT.
-// Textos do PDF; cada card leva ao portfólio. Sem foto ainda: card só com texto.
+// "Conheça nossos projetos" (docx R10). Cada card leva à ficha do projeto
+// no portfólio (âncora com o id do projeto). Sem foto ainda: card só com texto.
 const PROJETOS = [
   {
+    id: "ufv-juazeiro",
     nome: "UFV Juazeiro",
-    categoria: "Energia solar",
-    linha: "7.021 kWp em Juazeiro (BA), EPC BOS com tracker.",
+    texto: "Usina solar de 7.021 kWp em Juazeiro (BA), com 11.900 módulos instalados em estruturas que acompanham a posição do sol.",
     imagem: "/images/portfolio/epc/ufv-juazeiro.webp",
-    alt: "Vista aérea da UFV Juazeiro, usina solar com tracker em Juazeiro (BA)",
+    alt: "Fileiras de módulos solares da UFV Juazeiro, na Bahia",
   },
   {
+    id: "se-areia-branca",
     nome: "SE Areia Branca",
-    categoria: "Subestação",
-    linha: "69 kV e 50 MVA em Lauro de Freitas (BA).",
+    texto: "Subestação de 69 kV e 50 MVA em Lauro de Freitas (BA). O projeto ocupa uma área de 16 mil m².",
     imagem: null,
   },
   {
+    id: "bess-civil-towers",
     nome: "BESS Civil Towers",
-    categoria: "BESS",
-    linha: "215 kWh em edifício comercial em Salvador (BA).",
+    texto: "No edifício comercial em Salvador (BA), baterias com capacidade de 215 kWh armazenam energia gerada na cobertura do estacionamento.",
+    imagem: null,
+  },
+  {
+    id: "ufv-aterro-bandeirantes",
+    nome: "UFV Aterro Bandeirantes",
+    texto: "Usina solar com 4.480 módulos em estruturas fixas, implantada na área do Aterro Bandeirantes, em São Paulo (SP).",
     imagem: null,
   },
 ];
@@ -29,25 +35,24 @@ const PROJETOS = [
 function ProjetosDestaque() {
   return (
     <section className="projetos-destaque">
-      <h2>Projetos em destaque</h2>
+      <h2>Conheça nossos projetos</h2>
       <div className="projetos-lista">
         {PROJETOS.map((p) => (
           <article className={`projeto ${p.imagem ? "" : "projeto-sem-foto"}`} key={p.nome}>
-            <Link to="/portfolio/" className="projeto-link">
+            <Link to={`/portfolio/#${p.id}`} className="projeto-link">
               {p.imagem && (
                 <img className="projeto-foto" src={url(p.imagem)} alt={p.alt} {...dims(p.imagem)} loading="lazy" />
               )}
               <div className="projeto-texto">
-                <span className="projeto-categoria">{p.categoria}</span>
                 <h3>{p.nome}</h3>
-                <p>{p.linha}</p>
+                <p>{p.texto}</p>
               </div>
             </Link>
           </article>
         ))}
       </div>
       <Link to="/portfolio/" className="projetos-btn">
-        Conheça nosso portfólio
+        Veja mais projetos
       </Link>
     </section>
   );

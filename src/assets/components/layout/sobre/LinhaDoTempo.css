@@ -1,0 +1,135 @@
+/* Linha do tempo (docx R10): fundo verde da marca, textos brancos, linha laranja */
+.linha-do-tempo {
+  background-color: #047060;
+  color: white;
+  border-radius: 8px;
+  padding: 3rem 2.5rem 2rem;
+  margin-bottom: 4.5rem;
+}
+
+.linha-do-tempo h2 {
+  color: white;
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.ldt-janela {
+  overflow: hidden;
+  position: relative;
+}
+
+.ldt-trilho {
+  --visiveis: 3;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  transform: translateX(calc(var(--i, 0) * -100% / var(--visiveis)));
+  transition: transform 0.6s ease;
+  position: relative;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ldt-trilho {
+    transition: none;
+  }
+}
+
+.ldt-marco {
+  flex: 0 0 calc(100% / var(--visiveis));
+  padding: 0 1.5rem;
+  position: relative;
+  text-align: left;
+}
+
+/* Linha laranja ligando os anos */
+.ldt-marco::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 3.65rem;
+  height: 3px;
+  background-color: #bd791a;
+}
+
+.ldt-marco h3 {
+  color: white;
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 0 0 1.1rem;
+}
+
+.ldt-ponto {
+  display: block;
+  position: relative;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #bd791a;
+  border: 3px solid white;
+  margin-bottom: 1rem;
+  z-index: 1;
+}
+
+.ldt-marco p {
+  color: white !important;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.ldt-controles {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+button.ldt-btn {
+  min-width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 2px solid white;
+  background: transparent;
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 0 0.9rem;
+}
+
+button.ldt-pausa {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+button.ldt-btn:hover,
+button.ldt-btn:focus-visible {
+  background-color: #bd791a;
+  border-color: #bd791a;
+}
+
+@media (max-width: 991px) {
+  .ldt-trilho {
+    --visiveis: 2;
+  }
+}
+
+/* Celular: um marco por vez, com navegação por toque */
+@media (max-width: 599px) {
+  .linha-do-tempo {
+    padding: 2rem 1.25rem 1.5rem;
+  }
+
+  .linha-do-tempo h2 {
+    font-size: 1.5rem;
+  }
+
+  .ldt-trilho {
+    --visiveis: 1;
+  }
+
+  .ldt-marco {
+    padding: 0 0.5rem;
+  }
+}

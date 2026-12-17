@@ -1,23 +1,21 @@
 import "./QuemSomos.css";
-import { url } from "../../../../imagens";
 import { Link } from "react-router-dom";
-import { QUEM_SOMOS } from "../../../../conteudo/quemSomos";
 
+// "Sobre a 3P Energia" da Home (docx R10).
 function QuemSomos() {
   return (
-    <div className="quem-somos" id="quemsomos">
-      <img src={url("/images/quem-somos-3p.webp")} alt="3P Energia: Propósito, Performance e Preservação" width="1600" height="869" loading="lazy" />
-      <div className="text">
-        <h2>Quem Somos</h2>
-        {/* Texto do PDF, o mesmo da página Sobre */}
-        {QUEM_SOMOS.map((p) => (
-          <p key={p}>{p}</p>
-        ))}
-        <Link to="/sobre/" className="quem-somos-link">
-          Conheça a trajetória da 3P
-        </Link>
-      </div>
-    </div>
+    <section className="sobre-home" id="sobre">
+      <h2>Sobre a 3P Energia</h2>
+      <p>
+        Com experiência em engenharia e construção, a 3P Energia desenvolve projetos para empresas que
+        precisam ampliar a oferta de energia, reduzir custos ou manter equipamentos essenciais em
+        operação. Há mais de dez anos no setor elétrico, a empresa acompanha a implantação dos
+        empreendimentos desde os estudos iniciais até o comissionamento. A sede fica em Salvador (BA).
+      </p>
+      <Link to="/sobre/" className="sobre-home-btn">
+        Conheça a história da 3P
+      </Link>
+    </section>
   );
 }
 
