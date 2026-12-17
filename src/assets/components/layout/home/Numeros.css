@@ -20,25 +20,87 @@
   margin-bottom: 2rem;
 }
 
+/* Número em destaque: potência instalada (layout do site original) */
+.numero-destaque {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2.25rem;
+}
+
+.destaque-topo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #bd791a;
+}
+
+.destaque-icones {
+  display: inline-flex;
+  gap: 0.35rem;
+}
+
+.destaque-icones svg {
+  height: 1.5rem;
+  width: auto;
+}
+
+.destaque-mais {
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.destaque-valor {
+  font-family: "Montserrat", sans-serif;
+  color: #047060;
+  line-height: 0.85;
+  margin: 0.4rem 0 0.75rem;
+  white-space: nowrap;
+}
+
+.destaque-valor .contador-numero {
+  font-size: 8.5rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.destaque-unidade {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #bd791a;
+  margin-left: -0.35rem;
+}
+
+.destaque-legenda {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #616160;
+}
+
+/* Demais indicadores: três colunas separadas por fios laranja */
 .contadores {
   list-style: none;
-  padding: 0;
+  padding: 1.75rem 0 0;
   margin: 0;
+  border-top: 1px solid #e3e3e3;
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.75rem 2rem;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
 }
 
 .contadores li {
   display: flex;
   flex-direction: column;
-  border-left: 4px solid #bd791a;
-  padding-left: 1rem;
+  border-left: 3px solid #bd791a;
+  padding-left: 0.9rem;
 }
 
 .contador-mais {
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: #bd791a;
 }
 
@@ -46,22 +108,26 @@
   font-family: "Montserrat", sans-serif;
   color: #047060;
   line-height: 1.1;
+  white-space: nowrap;
 }
 
 .contador-numero {
-  font-size: 3rem;
+  font-size: 2.4rem;
   font-weight: 800;
+  letter-spacing: -0.02em;
 }
 
 .contador-unidade {
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   font-weight: 800;
+  color: #bd791a;
 }
 
 .contador-legenda {
-  font-size: 0.95rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
   color: #616160;
-  margin-top: 0.25rem;
+  margin-top: 0.3rem;
 }
 
 /* Valor final para leitores de tela (o número animado fica oculto para eles) */
@@ -145,12 +211,39 @@
   }
 }
 
+@media (max-width: 899px) {
+  .numero-destaque {
+    align-items: center;
+    text-align: center;
+  }
+}
+
 @media (max-width: 599px) {
-  .contadores {
-    grid-template-columns: 1fr;
+  .destaque-valor .contador-numero {
+    font-size: 6rem;
   }
 
-  .contador-numero {
-    font-size: 2.5rem;
+  .destaque-unidade {
+    font-size: 1.8rem;
   }
+
+  .contadores {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+}
+
+/* index.css deixa todo <span> cinza e com peso 400: aqui o número e os
+   ícones herdam a cor e o peso do bloco */
+.contador-numero span {
+  font-weight: inherit;
+  color: inherit;
+}
+
+.contador-numero {
+  color: #047060;
+}
+
+.destaque-icones {
+  color: #bd791a;
 }

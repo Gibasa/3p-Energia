@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { dims, url } from "../../../../imagens";
 import { confirmado } from "../../../../conteudo/aguardar";
+import IconesEnergia from "./IconesEnergia";
 import "./Numeros.css";
 
 // "A 3P em números" (docx R10): quatro contadores + mapa de presença.
@@ -49,6 +50,10 @@ function Contador({ valor }) {
 }
 
 function Numeros() {
+  // Com a potência confirmada, ela vira o número em destaque; os demais ficam abaixo.
+  const destaque = INDICADORES[0].chave ? INDICADORES[0] : null;
+  const demais = destaque ? INDICADORES.slice(1) : INDICADORES;
+
   return (
     <section className="numeros" id="numeros">
       <div className="numeros-texto">
@@ -57,8 +62,21 @@ function Numeros() {
           A 3P Energia já realizou projetos em quatro regiões do Brasil. Do Nordeste ao Sul, as obras
           incluem usinas solares, sistemas de armazenamento em baterias e instalações de alta tensão.
         </p>
+        {/* Potência instalada em destaque, como no site original */}
+        {destaque && (
+          <div className="numero-destaque">
+            <span className="destaque-topo">
+              <IconesEnergia className="destaque-icones" />
+              <span className="destaque-mais">Mais de</span>
+            </span>
+            <span className="destaque-valor">
+              <Contador valor={destaque.valor} /> <span className="destaque-unidade">{destaque.unidade}</span>
+            </span>
+            <span className="destaque-legenda">{destaque.legenda}</span>
+          </div>
+        )}
         <ul className="contadores">
-          {INDICADORES.map((i) => (
+          {demais.map((i) => (
             <li key={i.unidade + i.valor}>
               <span className="contador-mais">Mais de</span>
               <span className="contador-valor">

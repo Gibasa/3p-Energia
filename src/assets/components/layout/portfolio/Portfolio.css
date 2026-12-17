@@ -306,3 +306,13 @@ a.portfolio-btn:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* Vídeos alinhados mesmo quando as legendas têm alturas diferentes */
+.video-obra {
+  display: flex;
+  flex-direction: column;
+}
+
+.video-obra p {
+  flex: 1;
+}
