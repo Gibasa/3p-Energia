@@ -45,7 +45,12 @@
   color: #bd791a;
 }
 
-.servico-card-subtitulo {
+/* ".servicos .servico-card-subtitulo" vence a regra antiga ".servicos p"
+   (Servicos.css), que dá padding lateral de 11rem e fonte maior */
+.servicos .servico-card-subtitulo {
+  width: auto;
+  padding: 0;
+  text-align: left;
   margin: 0 0 0.5rem;
   font-size: 0.95rem;
   font-weight: 600;
