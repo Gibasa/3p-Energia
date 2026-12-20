@@ -1,4 +1,7 @@
 .banner {
+  /* Altura do vídeo coberta pelo menu fixo: 50 px com o menu recolhido,
+     90 px com o menu completo (a partir de 992 px) */
+  --menu-cobre: 50px;
   background-repeat: no-repeat;
   background-size: cover;
   display: flex;
@@ -41,7 +44,8 @@
   justify-content: center;
   align-items: center;
   position: absolute;
-  top: 50%;
+  /* Centro da parte visível do vídeo (abaixo do menu fixo) */
+  top: calc(50% + var(--menu-cobre) / 2);
   left: 50%;
   transform: translate(-50%, -50%);
   text-align: center;
@@ -187,5 +191,11 @@ a.banner-btn-claro:hover {
   a.banner-btn {
     font-size: 0.9rem;
     padding: 0.55rem 1rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .banner {
+    --menu-cobre: 90px;
   }
 }
