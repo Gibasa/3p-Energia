@@ -199,3 +199,17 @@ a.banner-btn-claro:hover {
     --menu-cobre: 90px;
   }
 }
+
+/* Desktop: caixa na largura do título, para o H1 ficar em duas linhas */
+@media (min-width: 992px) {
+  .banner-box {
+    width: max-content;
+    max-width: 92vw;
+    padding: 14px 40px;
+  }
+}
+
+/* Subtítulo em linhas equilibradas (sem palavra sozinha na última linha) */
+.banner-subtitulo {
+  text-wrap: balance;
+}
